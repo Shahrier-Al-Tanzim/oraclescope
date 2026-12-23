@@ -1,6 +1,8 @@
-# CSE 791 test-oracle study
+# OracleScope
 
-Reproduction package for the paper's Luna and Gemini tables and figures.
+OracleScope studies how language models generate test oracles for software requirements that allow more than one valid output. A test oracle checks whether an output satisfies the requirement.
+
+The study compares direct assertion generation, requirement rewriting, and reminders to preserve valid alternatives. It measures whether the generated assertions accept valid outputs, reject invalid outputs, and remain effective when the evaluation examples change. This repository contains the reproducible Luna and Gemini analysis and the figures and tables for the paper.
 
 - [Run instructions and metric definitions](paper_analysis/README.md)
 - [Generated figures](paper_analysis/output/figures)
