@@ -1,0 +1,8 @@
+{
+  "category_counts": {
+    "explicit_choice_retained": 56,
+    "uncertain_or_undetected": 34
+  },
+  "returned_B_rewrites": 90,
+  "scheduled_B_rewrites": 90
+}

@@ -1,0 +1,359 @@
+{
+  "conditions": {
+    "A": {
+      "attempted_assertion_requests": 90,
+      "attempts_all_stages": 90,
+      "attempts_with_known_tokens": 90,
+      "full_passes": 44,
+      "invalid_accept": 13,
+      "invalid_error": 41,
+      "invalid_reject": 219,
+      "known_total_tokens": 702349,
+      "requests_seconds": 868.6299999996952,
+      "returned_assertions": 90,
+      "scheduled_assertions": 90,
+      "valid_accept": 178,
+      "valid_error": 6,
+      "valid_reject": 2
+    },
+    "B": {
+      "attempted_assertion_requests": 90,
+      "attempts_all_stages": 180,
+      "attempts_with_known_tokens": 180,
+      "full_passes": 47,
+      "invalid_accept": 13,
+      "invalid_error": 42,
+      "invalid_reject": 218,
+      "known_total_tokens": 1391398,
+      "requests_seconds": 1767.6380000002657,
+      "returned_assertions": 90,
+      "scheduled_assertions": 90,
+      "valid_accept": 170,
+      "valid_error": 10,
+      "valid_reject": 6
+    },
+    "C": {
+      "attempted_assertion_requests": 90,
+      "attempts_all_stages": 180,
+      "attempts_with_known_tokens": 180,
+      "full_passes": 40,
+      "invalid_accept": 12,
+      "invalid_error": 47,
+      "invalid_reject": 214,
+      "known_total_tokens": 1396770,
+      "requests_seconds": 1814.8550000004145,
+      "returned_assertions": 90,
+      "scheduled_assertions": 90,
+      "valid_accept": 168,
+      "valid_error": 10,
+      "valid_reject": 8
+    },
+    "D": {
+      "attempted_assertion_requests": 90,
+      "attempts_all_stages": 90,
+      "attempts_with_known_tokens": 90,
+      "full_passes": 45,
+      "invalid_accept": 7,
+      "invalid_error": 39,
+      "invalid_reject": 227,
+      "known_total_tokens": 707680,
+      "requests_seconds": 919.9000000000506,
+      "returned_assertions": 90,
+      "scheduled_assertions": 90,
+      "valid_accept": 174,
+      "valid_error": 4,
+      "valid_reject": 8
+    }
+  },
+  "effort_strata": {
+    "medium": {
+      "scheduled_blocks": 8,
+      "summary": {
+        "conditions": {
+          "A": {
+            "attempted_assertion_requests": 8,
+            "attempts_all_stages": 8,
+            "attempts_with_known_tokens": 8,
+            "full_passes": 1,
+            "invalid_accept": 6,
+            "invalid_error": 2,
+            "invalid_reject": 17,
+            "known_total_tokens": 59896,
+            "requests_seconds": 39.84399999999732,
+            "returned_assertions": 8,
+            "scheduled_assertions": 8,
+            "valid_accept": 16
+          },
+          "B": {
+            "attempted_assertion_requests": 8,
+            "attempts_all_stages": 16,
+            "attempts_with_known_tokens": 16,
+            "full_passes": 0,
+            "invalid_accept": 6,
+            "invalid_error": 5,
+            "invalid_reject": 14,
+            "known_total_tokens": 118671,
+            "requests_seconds": 78.34299999997893,
+            "returned_assertions": 8,
+            "scheduled_assertions": 8,
+            "valid_accept": 12,
+            "valid_error": 2,
+            "valid_reject": 2
+          },
+          "C": {
+            "attempted_assertion_requests": 8,
+            "attempts_all_stages": 16,
+            "attempts_with_known_tokens": 16,
+            "full_passes": 1,
+            "invalid_accept": 3,
+            "invalid_error": 6,
+            "invalid_reject": 16,
+            "known_total_tokens": 118869,
+            "requests_seconds": 78.22900000002119,
+            "returned_assertions": 8,
+            "scheduled_assertions": 8,
+            "valid_accept": 12,
+            "valid_error": 2,
+            "valid_reject": 2
+          },
+          "D": {
+            "attempted_assertion_requests": 8,
+            "attempts_all_stages": 8,
+            "attempts_with_known_tokens": 8,
+            "full_passes": 1,
+            "invalid_accept": 4,
+            "invalid_error": 5,
+            "invalid_reject": 16,
+            "known_total_tokens": 60005,
+            "requests_seconds": 36.24899999999616,
+            "returned_assertions": 8,
+            "scheduled_assertions": 8,
+            "valid_accept": 12,
+            "valid_error": 2,
+            "valid_reject": 2
+          }
+        },
+        "paired_comparisons": {
+          "B_minus_A_full_pass": {
+            "ci95": [
+              -0.375,
+              0
+            ],
+            "estimate": -0.125,
+            "matched_blocks": 8,
+            "p_value": 1.0,
+            "tasks": 8
+          },
+          "C_minus_B_false_rejection": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "estimate": 0.0,
+            "holm_p_value": 1,
+            "matched_blocks": 3,
+            "p_value": 1.0,
+            "tasks": 3
+          },
+          "C_minus_B_invalid_acceptance": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "estimate": 0.0,
+            "holm_p_value": 1,
+            "matched_blocks": 3,
+            "p_value": 1.0,
+            "tasks": 3
+          },
+          "C_minus_D_full_pass": {
+            "ci95": [
+              0,
+              0
+            ],
+            "estimate": 0,
+            "holm_p_value": 1,
+            "matched_blocks": 8,
+            "p_value": 1.0,
+            "tasks": 8
+          }
+        }
+      }
+    },
+    "mixed": [
+      {
+        "case": "MAIN-AtCoder-abc396_e",
+        "effort_by_stage": {
+          "A_assertion": "medium",
+          "B_assertion": "xhigh",
+          "B_rewrite": "medium",
+          "C_assertion": "xhigh",
+          "C_rewrite": "xhigh",
+          "D_assertion": "xhigh"
+        },
+        "repeat": 1
+      }
+    ],
+    "xhigh": {
+      "scheduled_blocks": 81,
+      "summary": {
+        "conditions": {
+          "A": {
+            "attempted_assertion_requests": 81,
+            "attempts_all_stages": 81,
+            "attempts_with_known_tokens": 81,
+            "full_passes": 43,
+            "invalid_accept": 7,
+            "invalid_error": 36,
+            "invalid_reject": 202,
+            "known_total_tokens": 634500,
+            "requests_seconds": 822.8479999997032,
+            "returned_assertions": 81,
+            "scheduled_assertions": 81,
+            "valid_accept": 162,
+            "valid_error": 4,
+            "valid_reject": 2
+          },
+          "B": {
+            "attempted_assertion_requests": 81,
+            "attempts_all_stages": 162,
+            "attempts_with_known_tokens": 162,
+            "full_passes": 47,
+            "invalid_accept": 7,
+            "invalid_error": 34,
+            "invalid_reject": 204,
+            "known_total_tokens": 1256814,
+            "requests_seconds": 1671.5770000002933,
+            "returned_assertions": 81,
+            "scheduled_assertions": 81,
+            "valid_accept": 158,
+            "valid_error": 6,
+            "valid_reject": 4
+          },
+          "C": {
+            "attempted_assertion_requests": 81,
+            "attempts_all_stages": 162,
+            "attempts_with_known_tokens": 162,
+            "full_passes": 39,
+            "invalid_accept": 9,
+            "invalid_error": 38,
+            "invalid_reject": 198,
+            "known_total_tokens": 1260626,
+            "requests_seconds": 1698.6260000003933,
+            "returned_assertions": 81,
+            "scheduled_assertions": 81,
+            "valid_accept": 156,
+            "valid_error": 6,
+            "valid_reject": 6
+          },
+          "D": {
+            "attempted_assertion_requests": 81,
+            "attempts_all_stages": 81,
+            "attempts_with_known_tokens": 81,
+            "full_passes": 44,
+            "invalid_accept": 3,
+            "invalid_error": 31,
+            "invalid_reject": 211,
+            "known_total_tokens": 639350,
+            "requests_seconds": 872.3550000000523,
+            "returned_assertions": 81,
+            "scheduled_assertions": 81,
+            "valid_accept": 162,
+            "valid_reject": 6
+          }
+        },
+        "paired_comparisons": {
+          "B_minus_A_full_pass": {
+            "ci95": [
+              -0.06666666666666667,
+              0.14444444444444443
+            ],
+            "estimate": 0.04444444444444444,
+            "matched_blocks": 81,
+            "p_value": 0.5078125,
+            "tasks": 30
+          },
+          "C_minus_B_false_rejection": {
+            "ci95": [
+              0.0,
+              0.19298245614035087
+            ],
+            "estimate": 0.07017543859649122,
+            "holm_p_value": 0.8236083984375,
+            "matched_blocks": 46,
+            "p_value": 0.5,
+            "tasks": 19
+          },
+          "C_minus_B_invalid_acceptance": {
+            "ci95": [
+              -0.011695906432748537,
+              0.06140350877192982
+            ],
+            "estimate": 0.023391812865497075,
+            "holm_p_value": 0.8236083984375,
+            "matched_blocks": 46,
+            "p_value": 0.3125,
+            "tasks": 19
+          },
+          "C_minus_D_full_pass": {
+            "ci95": [
+              -0.17222222222222222,
+              0.03888888888888888
+            ],
+            "estimate": -0.06666666666666667,
+            "holm_p_value": 0.8236083984375,
+            "matched_blocks": 81,
+            "p_value": 0.2745361328125,
+            "tasks": 30
+          }
+        }
+      }
+    }
+  },
+  "paired_comparisons": {
+    "B_minus_A_full_pass": {
+      "ci95": [
+        -0.04444444444444444,
+        0.1111111111111111
+      ],
+      "estimate": 0.03333333333333333,
+      "matched_blocks": 90,
+      "p_value": 0.6171875,
+      "tasks": 30
+    },
+    "C_minus_B_false_rejection": {
+      "ci95": [
+        0.0,
+        0.19298245614035087
+      ],
+      "estimate": 0.07017543859649122,
+      "holm_p_value": 0.9375,
+      "matched_blocks": 49,
+      "p_value": 0.5,
+      "tasks": 19
+    },
+    "C_minus_B_invalid_acceptance": {
+      "ci95": [
+        -0.005847953216374269,
+        0.05263157894736842
+      ],
+      "estimate": 0.023391812865497075,
+      "holm_p_value": 0.9375,
+      "matched_blocks": 49,
+      "p_value": 0.3125,
+      "tasks": 19
+    },
+    "C_minus_D_full_pass": {
+      "ci95": [
+        -0.14444444444444443,
+        0.03333333333333333
+      ],
+      "estimate": -0.05555555555555555,
+      "holm_p_value": 0.9375,
+      "matched_blocks": 90,
+      "p_value": 0.336669921875,
+      "tasks": 30
+    }
+  },
+  "pooled_analysis": "Descriptive across the scheduled Medium and Extra High segments"
+}

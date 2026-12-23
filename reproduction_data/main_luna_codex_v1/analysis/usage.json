@@ -1,0 +1,356 @@
+{
+  "A": {
+    "attempts": 90,
+    "attempts_with_duration": 90,
+    "known_tokens_per_full_pass": 15962.477272727272,
+    "known_tokens_per_scheduled_assertion": 7803.877777777778,
+    "seconds_known": 868.6299999996952,
+    "usage": {
+      "cachedInputTokens": {
+        "attempts_reporting": 90,
+        "known_sum": 281600
+      },
+      "inputTokens": {
+        "attempts_reporting": 90,
+        "known_sum": 673408
+      },
+      "outputTokens": {
+        "attempts_reporting": 90,
+        "known_sum": 28941
+      },
+      "reasoningOutputTokens": {
+        "attempts_reporting": 90,
+        "known_sum": 24551
+      },
+      "totalTokens": {
+        "attempts_reporting": 90,
+        "known_sum": 702349
+      }
+    }
+  },
+  "B": {
+    "attempts": 180,
+    "attempts_with_duration": 180,
+    "known_tokens_per_full_pass": 29604.212765957447,
+    "known_tokens_per_scheduled_assertion": 15459.977777777778,
+    "seconds_known": 1767.6380000002657,
+    "usage": {
+      "cachedInputTokens": {
+        "attempts_reporting": 180,
+        "known_sum": 530688
+      },
+      "inputTokens": {
+        "attempts_reporting": 180,
+        "known_sum": 1331941
+      },
+      "outputTokens": {
+        "attempts_reporting": 180,
+        "known_sum": 59457
+      },
+      "reasoningOutputTokens": {
+        "attempts_reporting": 180,
+        "known_sum": 46152
+      },
+      "totalTokens": {
+        "attempts_reporting": 180,
+        "known_sum": 1391398
+      }
+    }
+  },
+  "C": {
+    "attempts": 180,
+    "attempts_with_duration": 180,
+    "known_tokens_per_full_pass": 34919.25,
+    "known_tokens_per_scheduled_assertion": 15519.666666666666,
+    "seconds_known": 1814.8550000004145,
+    "usage": {
+      "cachedInputTokens": {
+        "attempts_reporting": 180,
+        "known_sum": 636544
+      },
+      "inputTokens": {
+        "attempts_reporting": 180,
+        "known_sum": 1334048
+      },
+      "outputTokens": {
+        "attempts_reporting": 180,
+        "known_sum": 62722
+      },
+      "reasoningOutputTokens": {
+        "attempts_reporting": 180,
+        "known_sum": 49113
+      },
+      "totalTokens": {
+        "attempts_reporting": 180,
+        "known_sum": 1396770
+      }
+    }
+  },
+  "D": {
+    "attempts": 90,
+    "attempts_with_duration": 90,
+    "known_tokens_per_full_pass": 15726.222222222223,
+    "known_tokens_per_scheduled_assertion": 7863.111111111111,
+    "seconds_known": 919.9000000000506,
+    "usage": {
+      "cachedInputTokens": {
+        "attempts_reporting": 90,
+        "known_sum": 236800
+      },
+      "inputTokens": {
+        "attempts_reporting": 90,
+        "known_sum": 675112
+      },
+      "outputTokens": {
+        "attempts_reporting": 90,
+        "known_sum": 32568
+      },
+      "reasoningOutputTokens": {
+        "attempts_reporting": 90,
+        "known_sum": 28222
+      },
+      "totalTokens": {
+        "attempts_reporting": 90,
+        "known_sum": 707680
+      }
+    }
+  },
+  "by_reasoning_effort": {
+    "medium": {
+      "A": {
+        "attempts": 9,
+        "attempts_with_duration": 9,
+        "known_tokens_per_full_pass": 67849.0,
+        "known_tokens_per_scheduled_assertion": 7538.777777777777,
+        "seconds_known": 45.78199999999197,
+        "usage": {
+          "cachedInputTokens": {
+            "attempts_reporting": 9,
+            "known_sum": 44800
+          },
+          "inputTokens": {
+            "attempts_reporting": 9,
+            "known_sum": 67451
+          },
+          "outputTokens": {
+            "attempts_reporting": 9,
+            "known_sum": 398
+          },
+          "reasoningOutputTokens": {
+            "attempts_reporting": 9,
+            "known_sum": 0
+          },
+          "totalTokens": {
+            "attempts_reporting": 9,
+            "known_sum": 67849
+          }
+        }
+      },
+      "B": {
+        "attempts": 17,
+        "attempts_with_duration": 17,
+        "known_tokens_per_full_pass": null,
+        "known_tokens_per_scheduled_assertion": 15826.0,
+        "seconds_known": 85.71799999997893,
+        "usage": {
+          "cachedInputTokens": {
+            "attempts_reporting": 17,
+            "known_sum": 73344
+          },
+          "inputTokens": {
+            "attempts_reporting": 17,
+            "known_sum": 125598
+          },
+          "outputTokens": {
+            "attempts_reporting": 17,
+            "known_sum": 1010
+          },
+          "reasoningOutputTokens": {
+            "attempts_reporting": 17,
+            "known_sum": 0
+          },
+          "totalTokens": {
+            "attempts_reporting": 17,
+            "known_sum": 126608
+          }
+        }
+      },
+      "C": {
+        "attempts": 16,
+        "attempts_with_duration": 16,
+        "known_tokens_per_full_pass": 118869.0,
+        "known_tokens_per_scheduled_assertion": 14858.625,
+        "seconds_known": 78.22900000002119,
+        "usage": {
+          "cachedInputTokens": {
+            "attempts_reporting": 16,
+            "known_sum": 70400
+          },
+          "inputTokens": {
+            "attempts_reporting": 16,
+            "known_sum": 118021
+          },
+          "outputTokens": {
+            "attempts_reporting": 16,
+            "known_sum": 848
+          },
+          "reasoningOutputTokens": {
+            "attempts_reporting": 16,
+            "known_sum": 0
+          },
+          "totalTokens": {
+            "attempts_reporting": 16,
+            "known_sum": 118869
+          }
+        }
+      },
+      "D": {
+        "attempts": 8,
+        "attempts_with_duration": 8,
+        "known_tokens_per_full_pass": 60005.0,
+        "known_tokens_per_scheduled_assertion": 7500.625,
+        "seconds_known": 36.24899999999616,
+        "usage": {
+          "cachedInputTokens": {
+            "attempts_reporting": 8,
+            "known_sum": 32000
+          },
+          "inputTokens": {
+            "attempts_reporting": 8,
+            "known_sum": 59712
+          },
+          "outputTokens": {
+            "attempts_reporting": 8,
+            "known_sum": 293
+          },
+          "reasoningOutputTokens": {
+            "attempts_reporting": 8,
+            "known_sum": 0
+          },
+          "totalTokens": {
+            "attempts_reporting": 8,
+            "known_sum": 60005
+          }
+        }
+      }
+    },
+    "xhigh": {
+      "A": {
+        "attempts": 81,
+        "attempts_with_duration": 81,
+        "known_tokens_per_full_pass": 14755.813953488372,
+        "known_tokens_per_scheduled_assertion": 7833.333333333333,
+        "seconds_known": 822.8479999997032,
+        "usage": {
+          "cachedInputTokens": {
+            "attempts_reporting": 81,
+            "known_sum": 236800
+          },
+          "inputTokens": {
+            "attempts_reporting": 81,
+            "known_sum": 605957
+          },
+          "outputTokens": {
+            "attempts_reporting": 81,
+            "known_sum": 28543
+          },
+          "reasoningOutputTokens": {
+            "attempts_reporting": 81,
+            "known_sum": 24551
+          },
+          "totalTokens": {
+            "attempts_reporting": 81,
+            "known_sum": 634500
+          }
+        }
+      },
+      "B": {
+        "attempts": 163,
+        "attempts_with_duration": 163,
+        "known_tokens_per_full_pass": 26910.425531914894,
+        "known_tokens_per_scheduled_assertion": 15424.268292682927,
+        "seconds_known": 1681.9200000002868,
+        "usage": {
+          "cachedInputTokens": {
+            "attempts_reporting": 163,
+            "known_sum": 457344
+          },
+          "inputTokens": {
+            "attempts_reporting": 163,
+            "known_sum": 1206343
+          },
+          "outputTokens": {
+            "attempts_reporting": 163,
+            "known_sum": 58447
+          },
+          "reasoningOutputTokens": {
+            "attempts_reporting": 163,
+            "known_sum": 46152
+          },
+          "totalTokens": {
+            "attempts_reporting": 163,
+            "known_sum": 1264790
+          }
+        }
+      },
+      "C": {
+        "attempts": 164,
+        "attempts_with_duration": 164,
+        "known_tokens_per_full_pass": 32766.69230769231,
+        "known_tokens_per_scheduled_assertion": 15584.158536585366,
+        "seconds_known": 1736.6260000003933,
+        "usage": {
+          "cachedInputTokens": {
+            "attempts_reporting": 164,
+            "known_sum": 566144
+          },
+          "inputTokens": {
+            "attempts_reporting": 164,
+            "known_sum": 1216027
+          },
+          "outputTokens": {
+            "attempts_reporting": 164,
+            "known_sum": 61874
+          },
+          "reasoningOutputTokens": {
+            "attempts_reporting": 164,
+            "known_sum": 49113
+          },
+          "totalTokens": {
+            "attempts_reporting": 164,
+            "known_sum": 1277901
+          }
+        }
+      },
+      "D": {
+        "attempts": 82,
+        "attempts_with_duration": 82,
+        "known_tokens_per_full_pass": 14719.886363636364,
+        "known_tokens_per_scheduled_assertion": 7898.475609756098,
+        "seconds_known": 883.6510000000544,
+        "usage": {
+          "cachedInputTokens": {
+            "attempts_reporting": 82,
+            "known_sum": 204800
+          },
+          "inputTokens": {
+            "attempts_reporting": 82,
+            "known_sum": 615400
+          },
+          "outputTokens": {
+            "attempts_reporting": 82,
+            "known_sum": 32275
+          },
+          "reasoningOutputTokens": {
+            "attempts_reporting": 82,
+            "known_sum": 28222
+          },
+          "totalTokens": {
+            "attempts_reporting": 82,
+            "known_sum": 647675
+          }
+        }
+      }
+    }
+  }
+}

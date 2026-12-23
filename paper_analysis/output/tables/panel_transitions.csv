@@ -1,0 +1,17 @@
+panel,metric,transition,count
+original,execution_transitions_affected,error to error,131
+original,execution_transitions_affected,executable to executable,97
+original,pass_transitions_affected,0 to 0,170
+original,pass_transitions_affected,1 to 1,58
+remove_null_candidate,execution_transitions_affected,error to error,7
+remove_null_candidate,execution_transitions_affected,error to executable,124
+remove_null_candidate,execution_transitions_affected,executable to executable,97
+remove_null_candidate,pass_transitions_affected,0 to 0,56
+remove_null_candidate,pass_transitions_affected,0 to 1,114
+remove_null_candidate,pass_transitions_affected,1 to 1,58
+replace_null_candidate,execution_transitions_affected,error to error,7
+replace_null_candidate,execution_transitions_affected,error to executable,124
+replace_null_candidate,execution_transitions_affected,executable to executable,97
+replace_null_candidate,pass_transitions_affected,0 to 0,56
+replace_null_candidate,pass_transitions_affected,0 to 1,114
+replace_null_candidate,pass_transitions_affected,1 to 1,58

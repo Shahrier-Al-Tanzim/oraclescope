@@ -1,0 +1,2701 @@
+{
+  "affected_null_panels": [
+    "MAIN-LeetCode-140",
+    "MAIN-LeetCode-17",
+    "MAIN-LeetCode-187",
+    "MAIN-LeetCode-216",
+    "MAIN-LeetCode-241",
+    "MAIN-LeetCode-301",
+    "MAIN-LeetCode-349",
+    "MAIN-LeetCode-39",
+    "MAIN-LeetCode-46",
+    "MAIN-LeetCode-49",
+    "MAIN-LeetCode-491",
+    "MAIN-LeetCode-599",
+    "MAIN-LeetCode-721",
+    "MAIN-LeetCode-77",
+    "MAIN-LeetCode-78",
+    "MAIN-LeetCode-784",
+    "MAIN-LeetCode-797",
+    "MAIN-LeetCode-811",
+    "MAIN-LeetCode-916"
+  ],
+  "complete_cases": [
+    "MAIN-AtCoder-abc395_a",
+    "MAIN-AtCoder-abc396_e",
+    "MAIN-AtCoder-arc191_c",
+    "MAIN-LeetCode-140",
+    "MAIN-LeetCode-1489",
+    "MAIN-LeetCode-17",
+    "MAIN-LeetCode-187",
+    "MAIN-LeetCode-2092",
+    "MAIN-LeetCode-2115",
+    "MAIN-LeetCode-216",
+    "MAIN-LeetCode-2392",
+    "MAIN-LeetCode-241",
+    "MAIN-LeetCode-2456",
+    "MAIN-LeetCode-301",
+    "MAIN-LeetCode-310",
+    "MAIN-LeetCode-349",
+    "MAIN-LeetCode-368",
+    "MAIN-LeetCode-39",
+    "MAIN-LeetCode-46",
+    "MAIN-LeetCode-49",
+    "MAIN-LeetCode-491",
+    "MAIN-LeetCode-599",
+    "MAIN-LeetCode-721",
+    "MAIN-LeetCode-77",
+    "MAIN-LeetCode-78",
+    "MAIN-LeetCode-784",
+    "MAIN-LeetCode-797",
+    "MAIN-LeetCode-811",
+    "MAIN-LeetCode-916",
+    "MAIN-LeetCode-927"
+  ],
+  "complete_tasks": {
+    "conditions": {
+      "A": {
+        "attempted_assertion_requests": 90,
+        "attempts_all_stages": 90,
+        "attempts_with_known_tokens": 90,
+        "full_passes": 44,
+        "invalid_accept": 13,
+        "invalid_error": 41,
+        "invalid_reject": 219,
+        "known_total_tokens": 702349,
+        "requests_seconds": 868.6299999996952,
+        "returned_assertions": 90,
+        "scheduled_assertions": 90,
+        "valid_accept": 178,
+        "valid_error": 6,
+        "valid_reject": 2
+      },
+      "B": {
+        "attempted_assertion_requests": 90,
+        "attempts_all_stages": 180,
+        "attempts_with_known_tokens": 180,
+        "full_passes": 47,
+        "invalid_accept": 13,
+        "invalid_error": 42,
+        "invalid_reject": 218,
+        "known_total_tokens": 1391398,
+        "requests_seconds": 1767.6380000002657,
+        "returned_assertions": 90,
+        "scheduled_assertions": 90,
+        "valid_accept": 170,
+        "valid_error": 10,
+        "valid_reject": 6
+      },
+      "C": {
+        "attempted_assertion_requests": 90,
+        "attempts_all_stages": 180,
+        "attempts_with_known_tokens": 180,
+        "full_passes": 40,
+        "invalid_accept": 12,
+        "invalid_error": 47,
+        "invalid_reject": 214,
+        "known_total_tokens": 1396770,
+        "requests_seconds": 1814.8550000004145,
+        "returned_assertions": 90,
+        "scheduled_assertions": 90,
+        "valid_accept": 168,
+        "valid_error": 10,
+        "valid_reject": 8
+      },
+      "D": {
+        "attempted_assertion_requests": 90,
+        "attempts_all_stages": 90,
+        "attempts_with_known_tokens": 90,
+        "full_passes": 45,
+        "invalid_accept": 7,
+        "invalid_error": 39,
+        "invalid_reject": 227,
+        "known_total_tokens": 707680,
+        "requests_seconds": 919.9000000000506,
+        "returned_assertions": 90,
+        "scheduled_assertions": 90,
+        "valid_accept": 174,
+        "valid_error": 4,
+        "valid_reject": 8
+      }
+    },
+    "paired_comparisons": {
+      "B_minus_A_full_pass": {
+        "ci95": [
+          -0.04444444444444444,
+          0.1111111111111111
+        ],
+        "estimate": 0.03333333333333333,
+        "matched_blocks": 90,
+        "p_value": 0.6171875,
+        "tasks": 30
+      },
+      "C_minus_B_false_rejection": {
+        "ci95": [
+          0.0,
+          0.19298245614035087
+        ],
+        "estimate": 0.07017543859649122,
+        "holm_p_value": 0.9375,
+        "matched_blocks": 49,
+        "p_value": 0.5,
+        "tasks": 19
+      },
+      "C_minus_B_invalid_acceptance": {
+        "ci95": [
+          -0.005847953216374269,
+          0.05263157894736842
+        ],
+        "estimate": 0.023391812865497075,
+        "holm_p_value": 0.9375,
+        "matched_blocks": 49,
+        "p_value": 0.3125,
+        "tasks": 19
+      },
+      "C_minus_D_full_pass": {
+        "ci95": [
+          -0.14444444444444443,
+          0.03333333333333333
+        ],
+        "estimate": -0.05555555555555555,
+        "holm_p_value": 0.9375,
+        "matched_blocks": 90,
+        "p_value": 0.336669921875,
+        "tasks": 30
+      }
+    }
+  },
+  "expanded_on_same_tasks": {
+    "expanded": {
+      "conditions": {
+        "A": {
+          "attempted_assertion_requests": 60,
+          "attempts_all_stages": 60,
+          "attempts_with_known_tokens": 60,
+          "full_passes": 17,
+          "invalid_accept": 13,
+          "invalid_error": 42,
+          "invalid_reject": 335,
+          "known_total_tokens": 461992,
+          "requests_seconds": 547.455999999825,
+          "returned_assertions": 60,
+          "scheduled_assertions": 60,
+          "valid_accept": 303,
+          "valid_error": 9
+        },
+        "B": {
+          "attempted_assertion_requests": 60,
+          "attempts_all_stages": 120,
+          "attempts_with_known_tokens": 120,
+          "full_passes": 20,
+          "invalid_accept": 11,
+          "invalid_error": 49,
+          "invalid_reject": 330,
+          "known_total_tokens": 912730,
+          "requests_seconds": 1028.7180000002186,
+          "returned_assertions": 60,
+          "scheduled_assertions": 60,
+          "valid_accept": 289,
+          "valid_error": 15,
+          "valid_reject": 8
+        },
+        "C": {
+          "attempted_assertion_requests": 60,
+          "attempts_all_stages": 120,
+          "attempts_with_known_tokens": 120,
+          "full_passes": 15,
+          "invalid_accept": 11,
+          "invalid_error": 46,
+          "invalid_reject": 333,
+          "known_total_tokens": 913882,
+          "requests_seconds": 1054.1990000003339,
+          "returned_assertions": 60,
+          "scheduled_assertions": 60,
+          "valid_accept": 275,
+          "valid_error": 11,
+          "valid_reject": 26
+        },
+        "D": {
+          "attempted_assertion_requests": 60,
+          "attempts_all_stages": 60,
+          "attempts_with_known_tokens": 60,
+          "full_passes": 18,
+          "invalid_accept": 9,
+          "invalid_error": 33,
+          "invalid_reject": 348,
+          "known_total_tokens": 466788,
+          "requests_seconds": 592.4010000000949,
+          "returned_assertions": 60,
+          "scheduled_assertions": 60,
+          "valid_accept": 302,
+          "valid_reject": 10
+        }
+      },
+      "paired_comparisons": {
+        "B_minus_A_full_pass": {
+          "ci95": [
+            -0.06666666666666667,
+            0.16666666666666666
+          ],
+          "estimate": 0.049999999999999996,
+          "matched_blocks": 60,
+          "p_value": 0.59375,
+          "tasks": 20
+        },
+        "C_minus_B_false_rejection": {
+          "ci95": [
+            0.0,
+            0.37037037037037035
+          ],
+          "estimate": 0.14814814814814814,
+          "holm_p_value": 1,
+          "matched_blocks": 22,
+          "p_value": 0.5,
+          "tasks": 9
+        },
+        "C_minus_B_invalid_acceptance": {
+          "ci95": [
+            -0.011111111111111112,
+            0.07098765432098765
+          ],
+          "estimate": 0.026543209876543208,
+          "holm_p_value": 1,
+          "matched_blocks": 22,
+          "p_value": 0.375,
+          "tasks": 9
+        },
+        "C_minus_D_full_pass": {
+          "ci95": [
+            -0.16666666666666666,
+            0.06666666666666667
+          ],
+          "estimate": -0.049999999999999996,
+          "holm_p_value": 1,
+          "matched_blocks": 60,
+          "p_value": 0.58984375,
+          "tasks": 20
+        }
+      }
+    },
+    "original": {
+      "conditions": {
+        "A": {
+          "attempted_assertion_requests": 60,
+          "attempts_all_stages": 60,
+          "attempts_with_known_tokens": 60,
+          "full_passes": 17,
+          "invalid_accept": 13,
+          "invalid_error": 35,
+          "invalid_reject": 132,
+          "known_total_tokens": 461992,
+          "requests_seconds": 547.455999999825,
+          "returned_assertions": 60,
+          "scheduled_assertions": 60,
+          "valid_accept": 118,
+          "valid_error": 2
+        },
+        "B": {
+          "attempted_assertion_requests": 60,
+          "attempts_all_stages": 120,
+          "attempts_with_known_tokens": 120,
+          "full_passes": 20,
+          "invalid_accept": 10,
+          "invalid_error": 39,
+          "invalid_reject": 131,
+          "known_total_tokens": 912730,
+          "requests_seconds": 1028.7180000002186,
+          "returned_assertions": 60,
+          "scheduled_assertions": 60,
+          "valid_accept": 108,
+          "valid_error": 8,
+          "valid_reject": 4
+        },
+        "C": {
+          "attempted_assertion_requests": 60,
+          "attempts_all_stages": 120,
+          "attempts_with_known_tokens": 120,
+          "full_passes": 15,
+          "invalid_accept": 11,
+          "invalid_error": 38,
+          "invalid_reject": 131,
+          "known_total_tokens": 913882,
+          "requests_seconds": 1054.1990000003339,
+          "returned_assertions": 60,
+          "scheduled_assertions": 60,
+          "valid_accept": 110,
+          "valid_error": 4,
+          "valid_reject": 6
+        },
+        "D": {
+          "attempted_assertion_requests": 60,
+          "attempts_all_stages": 60,
+          "attempts_with_known_tokens": 60,
+          "full_passes": 18,
+          "invalid_accept": 7,
+          "invalid_error": 33,
+          "invalid_reject": 140,
+          "known_total_tokens": 466788,
+          "requests_seconds": 592.4010000000949,
+          "returned_assertions": 60,
+          "scheduled_assertions": 60,
+          "valid_accept": 114,
+          "valid_reject": 6
+        }
+      },
+      "paired_comparisons": {
+        "B_minus_A_full_pass": {
+          "ci95": [
+            -0.06666666666666667,
+            0.16666666666666666
+          ],
+          "estimate": 0.049999999999999996,
+          "matched_blocks": 60,
+          "p_value": 0.59375,
+          "tasks": 20
+        },
+        "C_minus_B_false_rejection": {
+          "ci95": [
+            0.0,
+            0.37037037037037035
+          ],
+          "estimate": 0.14814814814814814,
+          "holm_p_value": 1,
+          "matched_blocks": 22,
+          "p_value": 0.5,
+          "tasks": 9
+        },
+        "C_minus_B_invalid_acceptance": {
+          "ci95": [
+            -0.024691358024691357,
+            0.09876543209876543
+          ],
+          "estimate": 0.037037037037037035,
+          "holm_p_value": 1,
+          "matched_blocks": 22,
+          "p_value": 0.5,
+          "tasks": 9
+        },
+        "C_minus_D_full_pass": {
+          "ci95": [
+            -0.16666666666666666,
+            0.06666666666666667
+          ],
+          "estimate": -0.049999999999999996,
+          "holm_p_value": 1,
+          "matched_blocks": 60,
+          "p_value": 0.58984375,
+          "tasks": 20
+        }
+      }
+    }
+  },
+  "first_round": {
+    "conditions": {
+      "A": {
+        "attempted_assertion_requests": 30,
+        "attempts_all_stages": 30,
+        "attempts_with_known_tokens": 30,
+        "full_passes": 12,
+        "invalid_accept": 7,
+        "invalid_error": 13,
+        "invalid_reject": 71,
+        "known_total_tokens": 232433,
+        "requests_seconds": 265.170999999973,
+        "returned_assertions": 30,
+        "scheduled_assertions": 30,
+        "valid_accept": 58,
+        "valid_error": 2,
+        "valid_reject": 2
+      },
+      "B": {
+        "attempted_assertion_requests": 30,
+        "attempts_all_stages": 60,
+        "attempts_with_known_tokens": 60,
+        "full_passes": 12,
+        "invalid_accept": 7,
+        "invalid_error": 17,
+        "invalid_reject": 67,
+        "known_total_tokens": 461968,
+        "requests_seconds": 583.9700000000012,
+        "returned_assertions": 30,
+        "scheduled_assertions": 30,
+        "valid_accept": 52,
+        "valid_error": 6,
+        "valid_reject": 4
+      },
+      "C": {
+        "attempted_assertion_requests": 30,
+        "attempts_all_stages": 60,
+        "attempts_with_known_tokens": 60,
+        "full_passes": 10,
+        "invalid_accept": 5,
+        "invalid_error": 19,
+        "invalid_reject": 67,
+        "known_total_tokens": 461684,
+        "requests_seconds": 555.9450000000506,
+        "returned_assertions": 30,
+        "scheduled_assertions": 30,
+        "valid_accept": 50,
+        "valid_error": 6,
+        "valid_reject": 6
+      },
+      "D": {
+        "attempted_assertion_requests": 30,
+        "attempts_all_stages": 30,
+        "attempts_with_known_tokens": 30,
+        "full_passes": 13,
+        "invalid_accept": 5,
+        "invalid_error": 16,
+        "invalid_reject": 70,
+        "known_total_tokens": 233590,
+        "requests_seconds": 274.3870000000461,
+        "returned_assertions": 30,
+        "scheduled_assertions": 30,
+        "valid_accept": 56,
+        "valid_error": 4,
+        "valid_reject": 2
+      }
+    },
+    "paired_comparisons": {
+      "B_minus_A_full_pass": {
+        "ci95": [
+          -0.13333333333333333,
+          0.13333333333333333
+        ],
+        "estimate": 0,
+        "matched_blocks": 30,
+        "p_value": 1.0,
+        "tasks": 30
+      },
+      "C_minus_B_false_rejection": {
+        "ci95": [
+          0.0,
+          0.28888888888888886
+        ],
+        "estimate": 0.1111111111111111,
+        "holm_p_value": 1,
+        "matched_blocks": 15,
+        "p_value": 0.5,
+        "tasks": 15
+      },
+      "C_minus_B_invalid_acceptance": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "estimate": 0.0,
+        "holm_p_value": 1,
+        "matched_blocks": 15,
+        "p_value": 1.0,
+        "tasks": 15
+      },
+      "C_minus_D_full_pass": {
+        "ci95": [
+          -0.23333333333333334,
+          0.03333333333333333
+        ],
+        "estimate": -0.1,
+        "holm_p_value": 1,
+        "matched_blocks": 30,
+        "p_value": 0.375,
+        "tasks": 30
+      }
+    }
+  },
+  "leave_source_out": {
+    "ClarifyCodeBench": {
+      "conditions": {
+        "A": {
+          "attempted_assertion_requests": 81,
+          "attempts_all_stages": 81,
+          "attempts_with_known_tokens": 81,
+          "full_passes": 38,
+          "invalid_accept": 13,
+          "invalid_error": 35,
+          "invalid_reject": 195,
+          "known_total_tokens": 628945,
+          "requests_seconds": 757.8319999997125,
+          "returned_assertions": 81,
+          "scheduled_assertions": 81,
+          "valid_accept": 163,
+          "valid_error": 2
+        },
+        "B": {
+          "attempted_assertion_requests": 81,
+          "attempts_all_stages": 162,
+          "attempts_with_known_tokens": 162,
+          "full_passes": 41,
+          "invalid_accept": 10,
+          "invalid_error": 39,
+          "invalid_reject": 194,
+          "known_total_tokens": 1245916,
+          "requests_seconds": 1537.26500000021,
+          "returned_assertions": 81,
+          "scheduled_assertions": 81,
+          "valid_accept": 153,
+          "valid_error": 8,
+          "valid_reject": 4
+        },
+        "C": {
+          "attempted_assertion_requests": 81,
+          "attempts_all_stages": 162,
+          "attempts_with_known_tokens": 162,
+          "full_passes": 35,
+          "invalid_accept": 12,
+          "invalid_error": 38,
+          "invalid_reject": 193,
+          "known_total_tokens": 1246625,
+          "requests_seconds": 1513.7270000003978,
+          "returned_assertions": 81,
+          "scheduled_assertions": 81,
+          "valid_accept": 155,
+          "valid_error": 4,
+          "valid_reject": 6
+        },
+        "D": {
+          "attempted_assertion_requests": 81,
+          "attempts_all_stages": 81,
+          "attempts_with_known_tokens": 81,
+          "full_passes": 38,
+          "invalid_accept": 7,
+          "invalid_error": 33,
+          "invalid_reject": 203,
+          "known_total_tokens": 633761,
+          "requests_seconds": 804.541000000138,
+          "returned_assertions": 81,
+          "scheduled_assertions": 81,
+          "valid_accept": 157,
+          "valid_reject": 8
+        }
+      },
+      "paired_comparisons": {
+        "B_minus_A_full_pass": {
+          "ci95": [
+            -0.04938271604938271,
+            0.12345679012345678
+          ],
+          "estimate": 0.037037037037037035,
+          "matched_blocks": 81,
+          "p_value": 0.59375,
+          "tasks": 27
+        },
+        "C_minus_B_false_rejection": {
+          "ci95": [
+            0.0,
+            0.22916666666666666
+          ],
+          "estimate": 0.08333333333333333,
+          "holm_p_value": 1,
+          "matched_blocks": 43,
+          "p_value": 0.5,
+          "tasks": 16
+        },
+        "C_minus_B_invalid_acceptance": {
+          "ci95": [
+            -0.006944444444444444,
+            0.0625
+          ],
+          "estimate": 0.027777777777777776,
+          "holm_p_value": 0.9375,
+          "matched_blocks": 43,
+          "p_value": 0.3125,
+          "tasks": 16
+        },
+        "C_minus_D_full_pass": {
+          "ci95": [
+            -0.13580246913580246,
+            0.04938271604938271
+          ],
+          "estimate": -0.037037037037037035,
+          "holm_p_value": 1,
+          "matched_blocks": 81,
+          "p_value": 0.61328125,
+          "tasks": 27
+        }
+      }
+    },
+    "LeetCode-public-statement": {
+      "conditions": {
+        "A": {
+          "attempted_assertion_requests": 30,
+          "attempts_all_stages": 30,
+          "attempts_with_known_tokens": 30,
+          "full_passes": 27,
+          "invalid_error": 6,
+          "invalid_reject": 87,
+          "known_total_tokens": 240357,
+          "requests_seconds": 321.17399999987015,
+          "returned_assertions": 30,
+          "scheduled_assertions": 30,
+          "valid_accept": 60,
+          "valid_error": 4,
+          "valid_reject": 2
+        },
+        "B": {
+          "attempted_assertion_requests": 30,
+          "attempts_all_stages": 60,
+          "attempts_with_known_tokens": 60,
+          "full_passes": 27,
+          "invalid_accept": 3,
+          "invalid_error": 3,
+          "invalid_reject": 87,
+          "known_total_tokens": 478668,
+          "requests_seconds": 738.9200000000471,
+          "returned_assertions": 30,
+          "scheduled_assertions": 30,
+          "valid_accept": 62,
+          "valid_error": 2,
+          "valid_reject": 2
+        },
+        "C": {
+          "attempted_assertion_requests": 30,
+          "attempts_all_stages": 60,
+          "attempts_with_known_tokens": 60,
+          "full_passes": 25,
+          "invalid_accept": 1,
+          "invalid_error": 9,
+          "invalid_reject": 83,
+          "known_total_tokens": 482888,
+          "requests_seconds": 760.6560000000807,
+          "returned_assertions": 30,
+          "scheduled_assertions": 30,
+          "valid_accept": 58,
+          "valid_error": 6,
+          "valid_reject": 2
+        },
+        "D": {
+          "attempted_assertion_requests": 30,
+          "attempts_all_stages": 30,
+          "attempts_with_known_tokens": 30,
+          "full_passes": 27,
+          "invalid_error": 6,
+          "invalid_reject": 87,
+          "known_total_tokens": 240892,
+          "requests_seconds": 327.4989999999557,
+          "returned_assertions": 30,
+          "scheduled_assertions": 30,
+          "valid_accept": 60,
+          "valid_error": 4,
+          "valid_reject": 2
+        }
+      },
+      "paired_comparisons": {
+        "B_minus_A_full_pass": {
+          "ci95": [
+            -0.09999999999999999,
+            0.09999999999999999
+          ],
+          "estimate": 0.0,
+          "matched_blocks": 30,
+          "p_value": 1.0,
+          "tasks": 10
+        },
+        "C_minus_B_false_rejection": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "estimate": 0.0,
+          "holm_p_value": 1,
+          "matched_blocks": 27,
+          "p_value": 1.0,
+          "tasks": 10
+        },
+        "C_minus_B_invalid_acceptance": {
+          "ci95": [
+            0.0,
+            0.03333333333333333
+          ],
+          "estimate": 0.01111111111111111,
+          "holm_p_value": 1,
+          "matched_blocks": 27,
+          "p_value": 1.0,
+          "tasks": 10
+        },
+        "C_minus_D_full_pass": {
+          "ci95": [
+            -0.19999999999999998,
+            0.06666666666666667
+          ],
+          "estimate": -0.06666666666666667,
+          "holm_p_value": 1,
+          "matched_blocks": 30,
+          "p_value": 0.625,
+          "tasks": 10
+        }
+      }
+    },
+    "VALTEST": {
+      "conditions": {
+        "A": {
+          "attempted_assertion_requests": 69,
+          "attempts_all_stages": 69,
+          "attempts_with_known_tokens": 69,
+          "full_passes": 23,
+          "invalid_accept": 13,
+          "invalid_error": 41,
+          "invalid_reject": 156,
+          "known_total_tokens": 535396,
+          "requests_seconds": 658.2539999998078,
+          "returned_assertions": 69,
+          "scheduled_assertions": 69,
+          "valid_accept": 133,
+          "valid_error": 6,
+          "valid_reject": 2
+        },
+        "B": {
+          "attempted_assertion_requests": 69,
+          "attempts_all_stages": 138,
+          "attempts_with_known_tokens": 138,
+          "full_passes": 26,
+          "invalid_accept": 13,
+          "invalid_error": 42,
+          "invalid_reject": 155,
+          "known_total_tokens": 1058212,
+          "requests_seconds": 1259.0910000002743,
+          "returned_assertions": 69,
+          "scheduled_assertions": 69,
+          "valid_accept": 125,
+          "valid_error": 10,
+          "valid_reject": 6
+        },
+        "C": {
+          "attempted_assertion_requests": 69,
+          "attempts_all_stages": 138,
+          "attempts_with_known_tokens": 138,
+          "full_passes": 20,
+          "invalid_accept": 11,
+          "invalid_error": 47,
+          "invalid_reject": 152,
+          "known_total_tokens": 1064027,
+          "requests_seconds": 1355.3270000003506,
+          "returned_assertions": 69,
+          "scheduled_assertions": 69,
+          "valid_accept": 123,
+          "valid_error": 10,
+          "valid_reject": 8
+        },
+        "D": {
+          "attempted_assertion_requests": 69,
+          "attempts_all_stages": 69,
+          "attempts_with_known_tokens": 69,
+          "full_passes": 25,
+          "invalid_accept": 7,
+          "invalid_error": 39,
+          "invalid_reject": 164,
+          "known_total_tokens": 540707,
+          "requests_seconds": 707.7600000000075,
+          "returned_assertions": 69,
+          "scheduled_assertions": 69,
+          "valid_accept": 131,
+          "valid_error": 4,
+          "valid_reject": 6
+        }
+      },
+      "paired_comparisons": {
+        "B_minus_A_full_pass": {
+          "ci95": [
+            -0.07246376811594203,
+            0.14492753623188406
+          ],
+          "estimate": 0.043478260869565216,
+          "matched_blocks": 69,
+          "p_value": 0.6171875,
+          "tasks": 23
+        },
+        "C_minus_B_false_rejection": {
+          "ci95": [
+            0.0,
+            0.3055555555555556
+          ],
+          "estimate": 0.1111111111111111,
+          "holm_p_value": 1,
+          "matched_blocks": 28,
+          "p_value": 0.5,
+          "tasks": 12
+        },
+        "C_minus_B_invalid_acceptance": {
+          "ci95": [
+            -0.018518518518518517,
+            0.07407407407407407
+          ],
+          "estimate": 0.027777777777777776,
+          "holm_p_value": 1,
+          "matched_blocks": 28,
+          "p_value": 0.5,
+          "tasks": 12
+        },
+        "C_minus_D_full_pass": {
+          "ci95": [
+            -0.17391304347826086,
+            0.02898550724637681
+          ],
+          "estimate": -0.07246376811594203,
+          "holm_p_value": 0.92138671875,
+          "matched_blocks": 69,
+          "p_value": 0.30712890625,
+          "tasks": 23
+        }
+      }
+    }
+  },
+  "leave_task_out_estimates": {
+    "B_minus_A_full_pass": {
+      "MAIN-AtCoder-abc395_a": 0.034482758620689655,
+      "MAIN-AtCoder-abc396_e": 0.022988505747126436,
+      "MAIN-AtCoder-arc191_c": 0.04597701149425287,
+      "MAIN-LeetCode-140": 0.022988505747126436,
+      "MAIN-LeetCode-1489": 0.034482758620689655,
+      "MAIN-LeetCode-17": 0.034482758620689655,
+      "MAIN-LeetCode-187": 0.034482758620689655,
+      "MAIN-LeetCode-2092": 0.034482758620689655,
+      "MAIN-LeetCode-2115": 0.034482758620689655,
+      "MAIN-LeetCode-216": 0.034482758620689655,
+      "MAIN-LeetCode-2392": 0.034482758620689655,
+      "MAIN-LeetCode-241": 0.034482758620689655,
+      "MAIN-LeetCode-2456": 0.034482758620689655,
+      "MAIN-LeetCode-301": 0.022988505747126436,
+      "MAIN-LeetCode-310": 0.034482758620689655,
+      "MAIN-LeetCode-349": 0.05747126436781609,
+      "MAIN-LeetCode-368": 0.034482758620689655,
+      "MAIN-LeetCode-39": 0.034482758620689655,
+      "MAIN-LeetCode-46": 0.034482758620689655,
+      "MAIN-LeetCode-49": 0.011494252873563218,
+      "MAIN-LeetCode-491": 0.034482758620689655,
+      "MAIN-LeetCode-599": 0.034482758620689655,
+      "MAIN-LeetCode-721": 0.034482758620689655,
+      "MAIN-LeetCode-77": 0.022988505747126436,
+      "MAIN-LeetCode-78": 0.034482758620689655,
+      "MAIN-LeetCode-784": 0.022988505747126436,
+      "MAIN-LeetCode-797": 0.034482758620689655,
+      "MAIN-LeetCode-811": 0.04597701149425287,
+      "MAIN-LeetCode-916": 0.034482758620689655,
+      "MAIN-LeetCode-927": 0.034482758620689655,
+      "full_estimate": 0.03333333333333333
+    },
+    "C_minus_B_false_rejection": {
+      "MAIN-AtCoder-abc395_a": 0.07407407407407407,
+      "MAIN-AtCoder-abc396_e": 0.07407407407407407,
+      "MAIN-AtCoder-arc191_c": 0.07407407407407407,
+      "MAIN-LeetCode-140": 0.07407407407407407,
+      "MAIN-LeetCode-1489": 0.07407407407407407,
+      "MAIN-LeetCode-17": 0.05555555555555555,
+      "MAIN-LeetCode-187": 0.07407407407407407,
+      "MAIN-LeetCode-2092": 0.07407407407407407,
+      "MAIN-LeetCode-2115": 0.07407407407407407,
+      "MAIN-LeetCode-2392": 0.07407407407407407,
+      "MAIN-LeetCode-2456": 0.07407407407407407,
+      "MAIN-LeetCode-301": 0.07407407407407407,
+      "MAIN-LeetCode-310": 0.07407407407407407,
+      "MAIN-LeetCode-368": 0.07407407407407407,
+      "MAIN-LeetCode-599": 0.07407407407407407,
+      "MAIN-LeetCode-784": 0.07407407407407407,
+      "MAIN-LeetCode-811": 0.018518518518518517,
+      "MAIN-LeetCode-916": 0.07407407407407407,
+      "MAIN-LeetCode-927": 0.07407407407407407,
+      "full_estimate": 0.07017543859649122
+    },
+    "C_minus_B_invalid_acceptance": {
+      "MAIN-AtCoder-abc395_a": 0.024691358024691357,
+      "MAIN-AtCoder-abc396_e": 0.024691358024691357,
+      "MAIN-AtCoder-arc191_c": 0.024691358024691357,
+      "MAIN-LeetCode-140": 0.024691358024691357,
+      "MAIN-LeetCode-1489": 0.024691358024691357,
+      "MAIN-LeetCode-17": 0.024691358024691357,
+      "MAIN-LeetCode-187": 0.012345679012345678,
+      "MAIN-LeetCode-2092": 0.024691358024691357,
+      "MAIN-LeetCode-2115": 0.024691358024691357,
+      "MAIN-LeetCode-2392": 0.024691358024691357,
+      "MAIN-LeetCode-2456": 0.024691358024691357,
+      "MAIN-LeetCode-301": 0.018518518518518517,
+      "MAIN-LeetCode-310": 0.024691358024691357,
+      "MAIN-LeetCode-368": 0.024691358024691357,
+      "MAIN-LeetCode-599": 0.030864197530864196,
+      "MAIN-LeetCode-784": 0.018518518518518517,
+      "MAIN-LeetCode-811": 0.024691358024691357,
+      "MAIN-LeetCode-916": 0.024691358024691357,
+      "MAIN-LeetCode-927": 0.018518518518518517,
+      "full_estimate": 0.023391812865497075
+    },
+    "C_minus_D_full_pass": {
+      "MAIN-AtCoder-abc395_a": -0.04597701149425287,
+      "MAIN-AtCoder-abc396_e": -0.05747126436781609,
+      "MAIN-AtCoder-arc191_c": -0.04597701149425287,
+      "MAIN-LeetCode-140": -0.06896551724137931,
+      "MAIN-LeetCode-1489": -0.05747126436781609,
+      "MAIN-LeetCode-17": -0.04597701149425287,
+      "MAIN-LeetCode-187": -0.034482758620689655,
+      "MAIN-LeetCode-2092": -0.05747126436781609,
+      "MAIN-LeetCode-2115": -0.05747126436781609,
+      "MAIN-LeetCode-216": -0.05747126436781609,
+      "MAIN-LeetCode-2392": -0.06896551724137931,
+      "MAIN-LeetCode-241": -0.04597701149425287,
+      "MAIN-LeetCode-2456": -0.05747126436781609,
+      "MAIN-LeetCode-301": -0.04597701149425287,
+      "MAIN-LeetCode-310": -0.05747126436781609,
+      "MAIN-LeetCode-349": -0.04597701149425287,
+      "MAIN-LeetCode-368": -0.05747126436781609,
+      "MAIN-LeetCode-39": -0.05747126436781609,
+      "MAIN-LeetCode-46": -0.05747126436781609,
+      "MAIN-LeetCode-49": -0.06896551724137931,
+      "MAIN-LeetCode-491": -0.05747126436781609,
+      "MAIN-LeetCode-599": -0.06896551724137931,
+      "MAIN-LeetCode-721": -0.05747126436781609,
+      "MAIN-LeetCode-77": -0.05747126436781609,
+      "MAIN-LeetCode-78": -0.05747126436781609,
+      "MAIN-LeetCode-784": -0.06896551724137931,
+      "MAIN-LeetCode-797": -0.05747126436781609,
+      "MAIN-LeetCode-811": -0.04597701149425287,
+      "MAIN-LeetCode-916": -0.05747126436781609,
+      "MAIN-LeetCode-927": -0.04597701149425287,
+      "full_estimate": -0.05555555555555555
+    }
+  },
+  "panel_variants": {
+    "original": {
+      "common_eligible": {
+        "C_minus_B_false_rejection": {
+          "blocks": 49,
+          "ci95": [
+            0.0,
+            0.19298245614035087
+          ],
+          "estimate": 0.07017543859649122,
+          "nonzero_tasks": 2,
+          "p_value": 0.5,
+          "task_differences": {
+            "MAIN-AtCoder-abc395_a": 0.0,
+            "MAIN-AtCoder-abc396_e": 0.0,
+            "MAIN-AtCoder-arc191_c": 0.0,
+            "MAIN-LeetCode-140": 0.0,
+            "MAIN-LeetCode-1489": 0.0,
+            "MAIN-LeetCode-17": 0.3333333333333333,
+            "MAIN-LeetCode-187": 0.0,
+            "MAIN-LeetCode-2092": 0.0,
+            "MAIN-LeetCode-2115": 0.0,
+            "MAIN-LeetCode-2392": 0.0,
+            "MAIN-LeetCode-2456": 0.0,
+            "MAIN-LeetCode-301": 0.0,
+            "MAIN-LeetCode-310": 0.0,
+            "MAIN-LeetCode-368": 0.0,
+            "MAIN-LeetCode-599": 0.0,
+            "MAIN-LeetCode-784": 0.0,
+            "MAIN-LeetCode-811": 1.0,
+            "MAIN-LeetCode-916": 0.0,
+            "MAIN-LeetCode-927": 0.0
+          },
+          "tasks": 19
+        },
+        "C_minus_B_invalid_acceptance": {
+          "blocks": 49,
+          "ci95": [
+            -0.005847953216374269,
+            0.05263157894736842
+          ],
+          "estimate": 0.023391812865497075,
+          "nonzero_tasks": 5,
+          "p_value": 0.3125,
+          "task_differences": {
+            "MAIN-AtCoder-abc395_a": 0.0,
+            "MAIN-AtCoder-abc396_e": 0.0,
+            "MAIN-AtCoder-arc191_c": 0.0,
+            "MAIN-LeetCode-140": 0.0,
+            "MAIN-LeetCode-1489": 0.0,
+            "MAIN-LeetCode-17": 0.0,
+            "MAIN-LeetCode-187": 0.2222222222222222,
+            "MAIN-LeetCode-2092": 0.0,
+            "MAIN-LeetCode-2115": 0.0,
+            "MAIN-LeetCode-2392": 0.0,
+            "MAIN-LeetCode-2456": 0.0,
+            "MAIN-LeetCode-301": 0.1111111111111111,
+            "MAIN-LeetCode-310": 0.0,
+            "MAIN-LeetCode-368": 0.0,
+            "MAIN-LeetCode-599": -0.1111111111111111,
+            "MAIN-LeetCode-784": 0.1111111111111111,
+            "MAIN-LeetCode-811": 0.0,
+            "MAIN-LeetCode-916": 0.0,
+            "MAIN-LeetCode-927": 0.1111111111111111
+          },
+          "tasks": 19
+        }
+      },
+      "eligible": [
+        [
+          "MAIN-AtCoder-abc395_a",
+          1
+        ],
+        [
+          "MAIN-AtCoder-abc395_a",
+          2
+        ],
+        [
+          "MAIN-AtCoder-abc395_a",
+          3
+        ],
+        [
+          "MAIN-AtCoder-abc396_e",
+          2
+        ],
+        [
+          "MAIN-AtCoder-abc396_e",
+          3
+        ],
+        [
+          "MAIN-AtCoder-arc191_c",
+          2
+        ],
+        [
+          "MAIN-LeetCode-140",
+          1
+        ],
+        [
+          "MAIN-LeetCode-140",
+          2
+        ],
+        [
+          "MAIN-LeetCode-1489",
+          1
+        ],
+        [
+          "MAIN-LeetCode-1489",
+          2
+        ],
+        [
+          "MAIN-LeetCode-1489",
+          3
+        ],
+        [
+          "MAIN-LeetCode-17",
+          1
+        ],
+        [
+          "MAIN-LeetCode-17",
+          2
+        ],
+        [
+          "MAIN-LeetCode-17",
+          3
+        ],
+        [
+          "MAIN-LeetCode-187",
+          1
+        ],
+        [
+          "MAIN-LeetCode-187",
+          2
+        ],
+        [
+          "MAIN-LeetCode-187",
+          3
+        ],
+        [
+          "MAIN-LeetCode-2092",
+          1
+        ],
+        [
+          "MAIN-LeetCode-2092",
+          2
+        ],
+        [
+          "MAIN-LeetCode-2092",
+          3
+        ],
+        [
+          "MAIN-LeetCode-2115",
+          1
+        ],
+        [
+          "MAIN-LeetCode-2115",
+          2
+        ],
+        [
+          "MAIN-LeetCode-2115",
+          3
+        ],
+        [
+          "MAIN-LeetCode-2392",
+          1
+        ],
+        [
+          "MAIN-LeetCode-2392",
+          2
+        ],
+        [
+          "MAIN-LeetCode-2392",
+          3
+        ],
+        [
+          "MAIN-LeetCode-2456",
+          1
+        ],
+        [
+          "MAIN-LeetCode-2456",
+          2
+        ],
+        [
+          "MAIN-LeetCode-2456",
+          3
+        ],
+        [
+          "MAIN-LeetCode-301",
+          1
+        ],
+        [
+          "MAIN-LeetCode-301",
+          2
+        ],
+        [
+          "MAIN-LeetCode-301",
+          3
+        ],
+        [
+          "MAIN-LeetCode-310",
+          1
+        ],
+        [
+          "MAIN-LeetCode-310",
+          2
+        ],
+        [
+          "MAIN-LeetCode-310",
+          3
+        ],
+        [
+          "MAIN-LeetCode-368",
+          1
+        ],
+        [
+          "MAIN-LeetCode-368",
+          2
+        ],
+        [
+          "MAIN-LeetCode-368",
+          3
+        ],
+        [
+          "MAIN-LeetCode-599",
+          1
+        ],
+        [
+          "MAIN-LeetCode-599",
+          2
+        ],
+        [
+          "MAIN-LeetCode-599",
+          3
+        ],
+        [
+          "MAIN-LeetCode-784",
+          1
+        ],
+        [
+          "MAIN-LeetCode-784",
+          2
+        ],
+        [
+          "MAIN-LeetCode-784",
+          3
+        ],
+        [
+          "MAIN-LeetCode-811",
+          3
+        ],
+        [
+          "MAIN-LeetCode-916",
+          3
+        ],
+        [
+          "MAIN-LeetCode-927",
+          1
+        ],
+        [
+          "MAIN-LeetCode-927",
+          2
+        ],
+        [
+          "MAIN-LeetCode-927",
+          3
+        ]
+      ],
+      "execution_transitions_affected": {
+        "error to error": 131,
+        "executable to executable": 97
+      },
+      "lost_pairs": [],
+      "new_pairs": [],
+      "pass_transitions_affected": {
+        "0 to 0": 170,
+        "1 to 1": 58
+      },
+      "summary": {
+        "conditions": {
+          "A": {
+            "attempted_assertion_requests": 90,
+            "attempts_all_stages": 90,
+            "attempts_with_known_tokens": 90,
+            "full_passes": 44,
+            "invalid_accept": 13,
+            "invalid_error": 41,
+            "invalid_reject": 219,
+            "known_total_tokens": 702349,
+            "requests_seconds": 868.6299999996952,
+            "returned_assertions": 90,
+            "scheduled_assertions": 90,
+            "valid_accept": 178,
+            "valid_error": 6,
+            "valid_reject": 2
+          },
+          "B": {
+            "attempted_assertion_requests": 90,
+            "attempts_all_stages": 180,
+            "attempts_with_known_tokens": 180,
+            "full_passes": 47,
+            "invalid_accept": 13,
+            "invalid_error": 42,
+            "invalid_reject": 218,
+            "known_total_tokens": 1391398,
+            "requests_seconds": 1767.6380000002657,
+            "returned_assertions": 90,
+            "scheduled_assertions": 90,
+            "valid_accept": 170,
+            "valid_error": 10,
+            "valid_reject": 6
+          },
+          "C": {
+            "attempted_assertion_requests": 90,
+            "attempts_all_stages": 180,
+            "attempts_with_known_tokens": 180,
+            "full_passes": 40,
+            "invalid_accept": 12,
+            "invalid_error": 47,
+            "invalid_reject": 214,
+            "known_total_tokens": 1396770,
+            "requests_seconds": 1814.8550000004145,
+            "returned_assertions": 90,
+            "scheduled_assertions": 90,
+            "valid_accept": 168,
+            "valid_error": 10,
+            "valid_reject": 8
+          },
+          "D": {
+            "attempted_assertion_requests": 90,
+            "attempts_all_stages": 90,
+            "attempts_with_known_tokens": 90,
+            "full_passes": 45,
+            "invalid_accept": 7,
+            "invalid_error": 39,
+            "invalid_reject": 227,
+            "known_total_tokens": 707680,
+            "requests_seconds": 919.9000000000506,
+            "returned_assertions": 90,
+            "scheduled_assertions": 90,
+            "valid_accept": 174,
+            "valid_error": 4,
+            "valid_reject": 8
+          }
+        },
+        "paired_comparisons": {
+          "B_minus_A_full_pass": {
+            "ci95": [
+              -0.04444444444444444,
+              0.1111111111111111
+            ],
+            "estimate": 0.03333333333333333,
+            "matched_blocks": 90,
+            "p_value": 0.6171875,
+            "tasks": 30
+          },
+          "C_minus_B_false_rejection": {
+            "ci95": [
+              0.0,
+              0.19298245614035087
+            ],
+            "estimate": 0.07017543859649122,
+            "holm_p_value": 0.9375,
+            "matched_blocks": 49,
+            "p_value": 0.5,
+            "tasks": 19
+          },
+          "C_minus_B_invalid_acceptance": {
+            "ci95": [
+              -0.005847953216374269,
+              0.05263157894736842
+            ],
+            "estimate": 0.023391812865497075,
+            "holm_p_value": 0.9375,
+            "matched_blocks": 49,
+            "p_value": 0.3125,
+            "tasks": 19
+          },
+          "C_minus_D_full_pass": {
+            "ci95": [
+              -0.14444444444444443,
+              0.03333333333333333
+            ],
+            "estimate": -0.05555555555555555,
+            "holm_p_value": 0.9375,
+            "matched_blocks": 90,
+            "p_value": 0.336669921875,
+            "tasks": 30
+          }
+        }
+      }
+    },
+    "remove_null_candidate": {
+      "common_eligible": {
+        "C_minus_B_false_rejection": {
+          "blocks": 49,
+          "ci95": [
+            0.0,
+            0.19298245614035087
+          ],
+          "estimate": 0.07017543859649122,
+          "nonzero_tasks": 2,
+          "p_value": 0.5,
+          "task_differences": {
+            "MAIN-AtCoder-abc395_a": 0.0,
+            "MAIN-AtCoder-abc396_e": 0.0,
+            "MAIN-AtCoder-arc191_c": 0.0,
+            "MAIN-LeetCode-140": 0.0,
+            "MAIN-LeetCode-1489": 0.0,
+            "MAIN-LeetCode-17": 0.3333333333333333,
+            "MAIN-LeetCode-187": 0.0,
+            "MAIN-LeetCode-2092": 0.0,
+            "MAIN-LeetCode-2115": 0.0,
+            "MAIN-LeetCode-2392": 0.0,
+            "MAIN-LeetCode-2456": 0.0,
+            "MAIN-LeetCode-301": 0.0,
+            "MAIN-LeetCode-310": 0.0,
+            "MAIN-LeetCode-368": 0.0,
+            "MAIN-LeetCode-599": 0.0,
+            "MAIN-LeetCode-784": 0.0,
+            "MAIN-LeetCode-811": 1.0,
+            "MAIN-LeetCode-916": 0.0,
+            "MAIN-LeetCode-927": 0.0
+          },
+          "tasks": 19
+        },
+        "C_minus_B_invalid_acceptance": {
+          "blocks": 49,
+          "ci95": [
+            -0.008771929824561403,
+            0.07894736842105263
+          ],
+          "estimate": 0.03216374269005848,
+          "nonzero_tasks": 5,
+          "p_value": 0.3125,
+          "task_differences": {
+            "MAIN-AtCoder-abc395_a": 0.0,
+            "MAIN-AtCoder-abc396_e": 0.0,
+            "MAIN-AtCoder-arc191_c": 0.0,
+            "MAIN-LeetCode-140": 0.0,
+            "MAIN-LeetCode-1489": 0.0,
+            "MAIN-LeetCode-17": 0.0,
+            "MAIN-LeetCode-187": 0.3333333333333333,
+            "MAIN-LeetCode-2092": 0.0,
+            "MAIN-LeetCode-2115": 0.0,
+            "MAIN-LeetCode-2392": 0.0,
+            "MAIN-LeetCode-2456": 0.0,
+            "MAIN-LeetCode-301": 0.16666666666666666,
+            "MAIN-LeetCode-310": 0.0,
+            "MAIN-LeetCode-368": 0.0,
+            "MAIN-LeetCode-599": -0.16666666666666666,
+            "MAIN-LeetCode-784": 0.16666666666666666,
+            "MAIN-LeetCode-811": 0.0,
+            "MAIN-LeetCode-916": 0.0,
+            "MAIN-LeetCode-927": 0.1111111111111111
+          },
+          "tasks": 19
+        }
+      },
+      "eligible": [
+        [
+          "MAIN-AtCoder-abc395_a",
+          1
+        ],
+        [
+          "MAIN-AtCoder-abc395_a",
+          2
+        ],
+        [
+          "MAIN-AtCoder-abc395_a",
+          3
+        ],
+        [
+          "MAIN-AtCoder-abc396_e",
+          2
+        ],
+        [
+          "MAIN-AtCoder-abc396_e",
+          3
+        ],
+        [
+          "MAIN-AtCoder-arc191_c",
+          2
+        ],
+        [
+          "MAIN-LeetCode-140",
+          1
+        ],
+        [
+          "MAIN-LeetCode-140",
+          2
+        ],
+        [
+          "MAIN-LeetCode-140",
+          3
+        ],
+        [
+          "MAIN-LeetCode-1489",
+          1
+        ],
+        [
+          "MAIN-LeetCode-1489",
+          2
+        ],
+        [
+          "MAIN-LeetCode-1489",
+          3
+        ],
+        [
+          "MAIN-LeetCode-17",
+          1
+        ],
+        [
+          "MAIN-LeetCode-17",
+          2
+        ],
+        [
+          "MAIN-LeetCode-17",
+          3
+        ],
+        [
+          "MAIN-LeetCode-187",
+          1
+        ],
+        [
+          "MAIN-LeetCode-187",
+          2
+        ],
+        [
+          "MAIN-LeetCode-187",
+          3
+        ],
+        [
+          "MAIN-LeetCode-2092",
+          1
+        ],
+        [
+          "MAIN-LeetCode-2092",
+          2
+        ],
+        [
+          "MAIN-LeetCode-2092",
+          3
+        ],
+        [
+          "MAIN-LeetCode-2115",
+          1
+        ],
+        [
+          "MAIN-LeetCode-2115",
+          2
+        ],
+        [
+          "MAIN-LeetCode-2115",
+          3
+        ],
+        [
+          "MAIN-LeetCode-216",
+          1
+        ],
+        [
+          "MAIN-LeetCode-216",
+          2
+        ],
+        [
+          "MAIN-LeetCode-216",
+          3
+        ],
+        [
+          "MAIN-LeetCode-2392",
+          1
+        ],
+        [
+          "MAIN-LeetCode-2392",
+          2
+        ],
+        [
+          "MAIN-LeetCode-2392",
+          3
+        ],
+        [
+          "MAIN-LeetCode-241",
+          1
+        ],
+        [
+          "MAIN-LeetCode-241",
+          2
+        ],
+        [
+          "MAIN-LeetCode-241",
+          3
+        ],
+        [
+          "MAIN-LeetCode-2456",
+          1
+        ],
+        [
+          "MAIN-LeetCode-2456",
+          2
+        ],
+        [
+          "MAIN-LeetCode-2456",
+          3
+        ],
+        [
+          "MAIN-LeetCode-301",
+          1
+        ],
+        [
+          "MAIN-LeetCode-301",
+          2
+        ],
+        [
+          "MAIN-LeetCode-301",
+          3
+        ],
+        [
+          "MAIN-LeetCode-310",
+          1
+        ],
+        [
+          "MAIN-LeetCode-310",
+          2
+        ],
+        [
+          "MAIN-LeetCode-310",
+          3
+        ],
+        [
+          "MAIN-LeetCode-368",
+          1
+        ],
+        [
+          "MAIN-LeetCode-368",
+          2
+        ],
+        [
+          "MAIN-LeetCode-368",
+          3
+        ],
+        [
+          "MAIN-LeetCode-39",
+          1
+        ],
+        [
+          "MAIN-LeetCode-39",
+          2
+        ],
+        [
+          "MAIN-LeetCode-39",
+          3
+        ],
+        [
+          "MAIN-LeetCode-46",
+          1
+        ],
+        [
+          "MAIN-LeetCode-46",
+          2
+        ],
+        [
+          "MAIN-LeetCode-46",
+          3
+        ],
+        [
+          "MAIN-LeetCode-49",
+          1
+        ],
+        [
+          "MAIN-LeetCode-49",
+          2
+        ],
+        [
+          "MAIN-LeetCode-49",
+          3
+        ],
+        [
+          "MAIN-LeetCode-491",
+          1
+        ],
+        [
+          "MAIN-LeetCode-491",
+          2
+        ],
+        [
+          "MAIN-LeetCode-491",
+          3
+        ],
+        [
+          "MAIN-LeetCode-599",
+          1
+        ],
+        [
+          "MAIN-LeetCode-599",
+          2
+        ],
+        [
+          "MAIN-LeetCode-599",
+          3
+        ],
+        [
+          "MAIN-LeetCode-721",
+          1
+        ],
+        [
+          "MAIN-LeetCode-721",
+          2
+        ],
+        [
+          "MAIN-LeetCode-721",
+          3
+        ],
+        [
+          "MAIN-LeetCode-77",
+          1
+        ],
+        [
+          "MAIN-LeetCode-77",
+          2
+        ],
+        [
+          "MAIN-LeetCode-77",
+          3
+        ],
+        [
+          "MAIN-LeetCode-78",
+          2
+        ],
+        [
+          "MAIN-LeetCode-78",
+          3
+        ],
+        [
+          "MAIN-LeetCode-784",
+          1
+        ],
+        [
+          "MAIN-LeetCode-784",
+          2
+        ],
+        [
+          "MAIN-LeetCode-784",
+          3
+        ],
+        [
+          "MAIN-LeetCode-797",
+          1
+        ],
+        [
+          "MAIN-LeetCode-797",
+          2
+        ],
+        [
+          "MAIN-LeetCode-797",
+          3
+        ],
+        [
+          "MAIN-LeetCode-811",
+          1
+        ],
+        [
+          "MAIN-LeetCode-811",
+          2
+        ],
+        [
+          "MAIN-LeetCode-811",
+          3
+        ],
+        [
+          "MAIN-LeetCode-916",
+          1
+        ],
+        [
+          "MAIN-LeetCode-916",
+          2
+        ],
+        [
+          "MAIN-LeetCode-916",
+          3
+        ],
+        [
+          "MAIN-LeetCode-927",
+          1
+        ],
+        [
+          "MAIN-LeetCode-927",
+          2
+        ],
+        [
+          "MAIN-LeetCode-927",
+          3
+        ]
+      ],
+      "execution_transitions_affected": {
+        "error to error": 7,
+        "error to executable": 124,
+        "executable to executable": 97
+      },
+      "lost_pairs": [],
+      "new_pairs": [
+        [
+          "MAIN-LeetCode-140",
+          3
+        ],
+        [
+          "MAIN-LeetCode-216",
+          1
+        ],
+        [
+          "MAIN-LeetCode-216",
+          2
+        ],
+        [
+          "MAIN-LeetCode-216",
+          3
+        ],
+        [
+          "MAIN-LeetCode-241",
+          1
+        ],
+        [
+          "MAIN-LeetCode-241",
+          2
+        ],
+        [
+          "MAIN-LeetCode-241",
+          3
+        ],
+        [
+          "MAIN-LeetCode-39",
+          1
+        ],
+        [
+          "MAIN-LeetCode-39",
+          2
+        ],
+        [
+          "MAIN-LeetCode-39",
+          3
+        ],
+        [
+          "MAIN-LeetCode-46",
+          1
+        ],
+        [
+          "MAIN-LeetCode-46",
+          2
+        ],
+        [
+          "MAIN-LeetCode-46",
+          3
+        ],
+        [
+          "MAIN-LeetCode-49",
+          1
+        ],
+        [
+          "MAIN-LeetCode-49",
+          2
+        ],
+        [
+          "MAIN-LeetCode-49",
+          3
+        ],
+        [
+          "MAIN-LeetCode-491",
+          1
+        ],
+        [
+          "MAIN-LeetCode-491",
+          2
+        ],
+        [
+          "MAIN-LeetCode-491",
+          3
+        ],
+        [
+          "MAIN-LeetCode-721",
+          1
+        ],
+        [
+          "MAIN-LeetCode-721",
+          2
+        ],
+        [
+          "MAIN-LeetCode-721",
+          3
+        ],
+        [
+          "MAIN-LeetCode-77",
+          1
+        ],
+        [
+          "MAIN-LeetCode-77",
+          2
+        ],
+        [
+          "MAIN-LeetCode-77",
+          3
+        ],
+        [
+          "MAIN-LeetCode-78",
+          2
+        ],
+        [
+          "MAIN-LeetCode-78",
+          3
+        ],
+        [
+          "MAIN-LeetCode-797",
+          1
+        ],
+        [
+          "MAIN-LeetCode-797",
+          2
+        ],
+        [
+          "MAIN-LeetCode-797",
+          3
+        ],
+        [
+          "MAIN-LeetCode-811",
+          1
+        ],
+        [
+          "MAIN-LeetCode-811",
+          2
+        ],
+        [
+          "MAIN-LeetCode-916",
+          1
+        ],
+        [
+          "MAIN-LeetCode-916",
+          2
+        ]
+      ],
+      "pass_transitions_affected": {
+        "0 to 0": 56,
+        "0 to 1": 114,
+        "1 to 1": 58
+      },
+      "summary": {
+        "conditions": {
+          "A": {
+            "attempted_assertion_requests": 90,
+            "attempts_all_stages": 90,
+            "attempts_with_known_tokens": 90,
+            "full_passes": 73,
+            "invalid_accept": 13,
+            "invalid_error": 8,
+            "invalid_reject": 195,
+            "known_total_tokens": 702349,
+            "requests_seconds": 868.6299999996952,
+            "returned_assertions": 90,
+            "scheduled_assertions": 90,
+            "valid_accept": 178,
+            "valid_error": 6,
+            "valid_reject": 2
+          },
+          "B": {
+            "attempted_assertion_requests": 90,
+            "attempts_all_stages": 180,
+            "attempts_with_known_tokens": 180,
+            "full_passes": 71,
+            "invalid_accept": 13,
+            "invalid_error": 11,
+            "invalid_reject": 192,
+            "known_total_tokens": 1391398,
+            "requests_seconds": 1767.6380000002657,
+            "returned_assertions": 90,
+            "scheduled_assertions": 90,
+            "valid_accept": 170,
+            "valid_error": 10,
+            "valid_reject": 6
+          },
+          "C": {
+            "attempted_assertion_requests": 90,
+            "attempts_all_stages": 180,
+            "attempts_with_known_tokens": 180,
+            "full_passes": 69,
+            "invalid_accept": 12,
+            "invalid_error": 13,
+            "invalid_reject": 191,
+            "known_total_tokens": 1396770,
+            "requests_seconds": 1814.8550000004145,
+            "returned_assertions": 90,
+            "scheduled_assertions": 90,
+            "valid_accept": 168,
+            "valid_error": 10,
+            "valid_reject": 8
+          },
+          "D": {
+            "attempted_assertion_requests": 90,
+            "attempts_all_stages": 90,
+            "attempts_with_known_tokens": 90,
+            "full_passes": 77,
+            "invalid_accept": 7,
+            "invalid_error": 6,
+            "invalid_reject": 203,
+            "known_total_tokens": 707680,
+            "requests_seconds": 919.9000000000506,
+            "returned_assertions": 90,
+            "scheduled_assertions": 90,
+            "valid_accept": 174,
+            "valid_error": 4,
+            "valid_reject": 8
+          }
+        },
+        "paired_comparisons": {
+          "B_minus_A_full_pass": {
+            "ci95": [
+              -0.12222222222222222,
+              0.06666666666666667
+            ],
+            "estimate": -0.02222222222222222,
+            "matched_blocks": 90,
+            "p_value": 0.818359375,
+            "tasks": 30
+          },
+          "C_minus_B_false_rejection": {
+            "ci95": [
+              -0.022988505747126436,
+              0.04597701149425287
+            ],
+            "estimate": 0.011494252873563218,
+            "holm_p_value": 1,
+            "matched_blocks": 83,
+            "p_value": 1.0,
+            "tasks": 29
+          },
+          "C_minus_B_invalid_acceptance": {
+            "ci95": [
+              -0.04597701149425287,
+              0.06513409961685823
+            ],
+            "estimate": 0.009578544061302681,
+            "holm_p_value": 1,
+            "matched_blocks": 83,
+            "p_value": 0.84228515625,
+            "tasks": 29
+          },
+          "C_minus_D_full_pass": {
+            "ci95": [
+              -0.18888888888888888,
+              0.01111111111111111
+            ],
+            "estimate": -0.08888888888888888,
+            "holm_p_value": 0.4053955078125,
+            "matched_blocks": 90,
+            "p_value": 0.1351318359375,
+            "tasks": 30
+          }
+        }
+      }
+    },
+    "replace_null_candidate": {
+      "common_eligible": {
+        "C_minus_B_false_rejection": {
+          "blocks": 49,
+          "ci95": [
+            0.0,
+            0.19298245614035087
+          ],
+          "estimate": 0.07017543859649122,
+          "nonzero_tasks": 2,
+          "p_value": 0.5,
+          "task_differences": {
+            "MAIN-AtCoder-abc395_a": 0.0,
+            "MAIN-AtCoder-abc396_e": 0.0,
+            "MAIN-AtCoder-arc191_c": 0.0,
+            "MAIN-LeetCode-140": 0.0,
+            "MAIN-LeetCode-1489": 0.0,
+            "MAIN-LeetCode-17": 0.3333333333333333,
+            "MAIN-LeetCode-187": 0.0,
+            "MAIN-LeetCode-2092": 0.0,
+            "MAIN-LeetCode-2115": 0.0,
+            "MAIN-LeetCode-2392": 0.0,
+            "MAIN-LeetCode-2456": 0.0,
+            "MAIN-LeetCode-301": 0.0,
+            "MAIN-LeetCode-310": 0.0,
+            "MAIN-LeetCode-368": 0.0,
+            "MAIN-LeetCode-599": 0.0,
+            "MAIN-LeetCode-784": 0.0,
+            "MAIN-LeetCode-811": 1.0,
+            "MAIN-LeetCode-916": 0.0,
+            "MAIN-LeetCode-927": 0.0
+          },
+          "tasks": 19
+        },
+        "C_minus_B_invalid_acceptance": {
+          "blocks": 49,
+          "ci95": [
+            -0.005847953216374269,
+            0.05263157894736842
+          ],
+          "estimate": 0.023391812865497075,
+          "nonzero_tasks": 5,
+          "p_value": 0.3125,
+          "task_differences": {
+            "MAIN-AtCoder-abc395_a": 0.0,
+            "MAIN-AtCoder-abc396_e": 0.0,
+            "MAIN-AtCoder-arc191_c": 0.0,
+            "MAIN-LeetCode-140": 0.0,
+            "MAIN-LeetCode-1489": 0.0,
+            "MAIN-LeetCode-17": 0.0,
+            "MAIN-LeetCode-187": 0.2222222222222222,
+            "MAIN-LeetCode-2092": 0.0,
+            "MAIN-LeetCode-2115": 0.0,
+            "MAIN-LeetCode-2392": 0.0,
+            "MAIN-LeetCode-2456": 0.0,
+            "MAIN-LeetCode-301": 0.1111111111111111,
+            "MAIN-LeetCode-310": 0.0,
+            "MAIN-LeetCode-368": 0.0,
+            "MAIN-LeetCode-599": -0.1111111111111111,
+            "MAIN-LeetCode-784": 0.1111111111111111,
+            "MAIN-LeetCode-811": 0.0,
+            "MAIN-LeetCode-916": 0.0,
+            "MAIN-LeetCode-927": 0.1111111111111111
+          },
+          "tasks": 19
+        }
+      },
+      "eligible": [
+        [
+          "MAIN-AtCoder-abc395_a",
+          1
+        ],
+        [
+          "MAIN-AtCoder-abc395_a",
+          2
+        ],
+        [
+          "MAIN-AtCoder-abc395_a",
+          3
+        ],
+        [
+          "MAIN-AtCoder-abc396_e",
+          2
+        ],
+        [
+          "MAIN-AtCoder-abc396_e",
+          3
+        ],
+        [
+          "MAIN-AtCoder-arc191_c",
+          2
+        ],
+        [
+          "MAIN-LeetCode-140",
+          1
+        ],
+        [
+          "MAIN-LeetCode-140",
+          2
+        ],
+        [
+          "MAIN-LeetCode-140",
+          3
+        ],
+        [
+          "MAIN-LeetCode-1489",
+          1
+        ],
+        [
+          "MAIN-LeetCode-1489",
+          2
+        ],
+        [
+          "MAIN-LeetCode-1489",
+          3
+        ],
+        [
+          "MAIN-LeetCode-17",
+          1
+        ],
+        [
+          "MAIN-LeetCode-17",
+          2
+        ],
+        [
+          "MAIN-LeetCode-17",
+          3
+        ],
+        [
+          "MAIN-LeetCode-187",
+          1
+        ],
+        [
+          "MAIN-LeetCode-187",
+          2
+        ],
+        [
+          "MAIN-LeetCode-187",
+          3
+        ],
+        [
+          "MAIN-LeetCode-2092",
+          1
+        ],
+        [
+          "MAIN-LeetCode-2092",
+          2
+        ],
+        [
+          "MAIN-LeetCode-2092",
+          3
+        ],
+        [
+          "MAIN-LeetCode-2115",
+          1
+        ],
+        [
+          "MAIN-LeetCode-2115",
+          2
+        ],
+        [
+          "MAIN-LeetCode-2115",
+          3
+        ],
+        [
+          "MAIN-LeetCode-216",
+          1
+        ],
+        [
+          "MAIN-LeetCode-216",
+          2
+        ],
+        [
+          "MAIN-LeetCode-216",
+          3
+        ],
+        [
+          "MAIN-LeetCode-2392",
+          1
+        ],
+        [
+          "MAIN-LeetCode-2392",
+          2
+        ],
+        [
+          "MAIN-LeetCode-2392",
+          3
+        ],
+        [
+          "MAIN-LeetCode-241",
+          1
+        ],
+        [
+          "MAIN-LeetCode-241",
+          2
+        ],
+        [
+          "MAIN-LeetCode-241",
+          3
+        ],
+        [
+          "MAIN-LeetCode-2456",
+          1
+        ],
+        [
+          "MAIN-LeetCode-2456",
+          2
+        ],
+        [
+          "MAIN-LeetCode-2456",
+          3
+        ],
+        [
+          "MAIN-LeetCode-301",
+          1
+        ],
+        [
+          "MAIN-LeetCode-301",
+          2
+        ],
+        [
+          "MAIN-LeetCode-301",
+          3
+        ],
+        [
+          "MAIN-LeetCode-310",
+          1
+        ],
+        [
+          "MAIN-LeetCode-310",
+          2
+        ],
+        [
+          "MAIN-LeetCode-310",
+          3
+        ],
+        [
+          "MAIN-LeetCode-368",
+          1
+        ],
+        [
+          "MAIN-LeetCode-368",
+          2
+        ],
+        [
+          "MAIN-LeetCode-368",
+          3
+        ],
+        [
+          "MAIN-LeetCode-39",
+          1
+        ],
+        [
+          "MAIN-LeetCode-39",
+          2
+        ],
+        [
+          "MAIN-LeetCode-39",
+          3
+        ],
+        [
+          "MAIN-LeetCode-46",
+          1
+        ],
+        [
+          "MAIN-LeetCode-46",
+          2
+        ],
+        [
+          "MAIN-LeetCode-46",
+          3
+        ],
+        [
+          "MAIN-LeetCode-49",
+          1
+        ],
+        [
+          "MAIN-LeetCode-49",
+          2
+        ],
+        [
+          "MAIN-LeetCode-49",
+          3
+        ],
+        [
+          "MAIN-LeetCode-491",
+          1
+        ],
+        [
+          "MAIN-LeetCode-491",
+          2
+        ],
+        [
+          "MAIN-LeetCode-491",
+          3
+        ],
+        [
+          "MAIN-LeetCode-599",
+          1
+        ],
+        [
+          "MAIN-LeetCode-599",
+          2
+        ],
+        [
+          "MAIN-LeetCode-599",
+          3
+        ],
+        [
+          "MAIN-LeetCode-721",
+          1
+        ],
+        [
+          "MAIN-LeetCode-721",
+          2
+        ],
+        [
+          "MAIN-LeetCode-721",
+          3
+        ],
+        [
+          "MAIN-LeetCode-77",
+          1
+        ],
+        [
+          "MAIN-LeetCode-77",
+          2
+        ],
+        [
+          "MAIN-LeetCode-77",
+          3
+        ],
+        [
+          "MAIN-LeetCode-78",
+          2
+        ],
+        [
+          "MAIN-LeetCode-78",
+          3
+        ],
+        [
+          "MAIN-LeetCode-784",
+          1
+        ],
+        [
+          "MAIN-LeetCode-784",
+          2
+        ],
+        [
+          "MAIN-LeetCode-784",
+          3
+        ],
+        [
+          "MAIN-LeetCode-797",
+          1
+        ],
+        [
+          "MAIN-LeetCode-797",
+          2
+        ],
+        [
+          "MAIN-LeetCode-797",
+          3
+        ],
+        [
+          "MAIN-LeetCode-811",
+          1
+        ],
+        [
+          "MAIN-LeetCode-811",
+          2
+        ],
+        [
+          "MAIN-LeetCode-811",
+          3
+        ],
+        [
+          "MAIN-LeetCode-916",
+          1
+        ],
+        [
+          "MAIN-LeetCode-916",
+          2
+        ],
+        [
+          "MAIN-LeetCode-916",
+          3
+        ],
+        [
+          "MAIN-LeetCode-927",
+          1
+        ],
+        [
+          "MAIN-LeetCode-927",
+          2
+        ],
+        [
+          "MAIN-LeetCode-927",
+          3
+        ]
+      ],
+      "execution_transitions_affected": {
+        "error to error": 7,
+        "error to executable": 124,
+        "executable to executable": 97
+      },
+      "lost_pairs": [],
+      "new_pairs": [
+        [
+          "MAIN-LeetCode-140",
+          3
+        ],
+        [
+          "MAIN-LeetCode-216",
+          1
+        ],
+        [
+          "MAIN-LeetCode-216",
+          2
+        ],
+        [
+          "MAIN-LeetCode-216",
+          3
+        ],
+        [
+          "MAIN-LeetCode-241",
+          1
+        ],
+        [
+          "MAIN-LeetCode-241",
+          2
+        ],
+        [
+          "MAIN-LeetCode-241",
+          3
+        ],
+        [
+          "MAIN-LeetCode-39",
+          1
+        ],
+        [
+          "MAIN-LeetCode-39",
+          2
+        ],
+        [
+          "MAIN-LeetCode-39",
+          3
+        ],
+        [
+          "MAIN-LeetCode-46",
+          1
+        ],
+        [
+          "MAIN-LeetCode-46",
+          2
+        ],
+        [
+          "MAIN-LeetCode-46",
+          3
+        ],
+        [
+          "MAIN-LeetCode-49",
+          1
+        ],
+        [
+          "MAIN-LeetCode-49",
+          2
+        ],
+        [
+          "MAIN-LeetCode-49",
+          3
+        ],
+        [
+          "MAIN-LeetCode-491",
+          1
+        ],
+        [
+          "MAIN-LeetCode-491",
+          2
+        ],
+        [
+          "MAIN-LeetCode-491",
+          3
+        ],
+        [
+          "MAIN-LeetCode-721",
+          1
+        ],
+        [
+          "MAIN-LeetCode-721",
+          2
+        ],
+        [
+          "MAIN-LeetCode-721",
+          3
+        ],
+        [
+          "MAIN-LeetCode-77",
+          1
+        ],
+        [
+          "MAIN-LeetCode-77",
+          2
+        ],
+        [
+          "MAIN-LeetCode-77",
+          3
+        ],
+        [
+          "MAIN-LeetCode-78",
+          2
+        ],
+        [
+          "MAIN-LeetCode-78",
+          3
+        ],
+        [
+          "MAIN-LeetCode-797",
+          1
+        ],
+        [
+          "MAIN-LeetCode-797",
+          2
+        ],
+        [
+          "MAIN-LeetCode-797",
+          3
+        ],
+        [
+          "MAIN-LeetCode-811",
+          1
+        ],
+        [
+          "MAIN-LeetCode-811",
+          2
+        ],
+        [
+          "MAIN-LeetCode-916",
+          1
+        ],
+        [
+          "MAIN-LeetCode-916",
+          2
+        ]
+      ],
+      "pass_transitions_affected": {
+        "0 to 0": 56,
+        "0 to 1": 114,
+        "1 to 1": 58
+      },
+      "summary": {
+        "conditions": {
+          "A": {
+            "attempted_assertion_requests": 90,
+            "attempts_all_stages": 90,
+            "attempts_with_known_tokens": 90,
+            "full_passes": 73,
+            "invalid_accept": 13,
+            "invalid_error": 9,
+            "invalid_reject": 251,
+            "known_total_tokens": 702349,
+            "requests_seconds": 868.6299999996952,
+            "returned_assertions": 90,
+            "scheduled_assertions": 90,
+            "valid_accept": 178,
+            "valid_error": 6,
+            "valid_reject": 2
+          },
+          "B": {
+            "attempted_assertion_requests": 90,
+            "attempts_all_stages": 180,
+            "attempts_with_known_tokens": 180,
+            "full_passes": 71,
+            "invalid_accept": 13,
+            "invalid_error": 15,
+            "invalid_reject": 245,
+            "known_total_tokens": 1391398,
+            "requests_seconds": 1767.6380000002657,
+            "returned_assertions": 90,
+            "scheduled_assertions": 90,
+            "valid_accept": 170,
+            "valid_error": 10,
+            "valid_reject": 6
+          },
+          "C": {
+            "attempted_assertion_requests": 90,
+            "attempts_all_stages": 180,
+            "attempts_with_known_tokens": 180,
+            "full_passes": 69,
+            "invalid_accept": 12,
+            "invalid_error": 15,
+            "invalid_reject": 246,
+            "known_total_tokens": 1396770,
+            "requests_seconds": 1814.8550000004145,
+            "returned_assertions": 90,
+            "scheduled_assertions": 90,
+            "valid_accept": 168,
+            "valid_error": 10,
+            "valid_reject": 8
+          },
+          "D": {
+            "attempted_assertion_requests": 90,
+            "attempts_all_stages": 90,
+            "attempts_with_known_tokens": 90,
+            "full_passes": 77,
+            "invalid_accept": 7,
+            "invalid_error": 6,
+            "invalid_reject": 260,
+            "known_total_tokens": 707680,
+            "requests_seconds": 919.9000000000506,
+            "returned_assertions": 90,
+            "scheduled_assertions": 90,
+            "valid_accept": 174,
+            "valid_error": 4,
+            "valid_reject": 8
+          }
+        },
+        "paired_comparisons": {
+          "B_minus_A_full_pass": {
+            "ci95": [
+              -0.12222222222222222,
+              0.06666666666666667
+            ],
+            "estimate": -0.02222222222222222,
+            "matched_blocks": 90,
+            "p_value": 0.818359375,
+            "tasks": 30
+          },
+          "C_minus_B_false_rejection": {
+            "ci95": [
+              -0.022988505747126436,
+              0.04597701149425287
+            ],
+            "estimate": 0.011494252873563218,
+            "holm_p_value": 1,
+            "matched_blocks": 83,
+            "p_value": 1.0,
+            "tasks": 29
+          },
+          "C_minus_B_invalid_acceptance": {
+            "ci95": [
+              -0.03065134099616858,
+              0.04597701149425287
+            ],
+            "estimate": 0.007662835249042145,
+            "holm_p_value": 1,
+            "matched_blocks": 83,
+            "p_value": 0.84228515625,
+            "tasks": 29
+          },
+          "C_minus_D_full_pass": {
+            "ci95": [
+              -0.18888888888888888,
+              0.01111111111111111
+            ],
+            "estimate": -0.08888888888888888,
+            "holm_p_value": 0.4053955078125,
+            "matched_blocks": 90,
+            "p_value": 0.1351318359375,
+            "tasks": 30
+          }
+        }
+      }
+    }
+  },
+  "unscored_and_error_bounds": {
+    "B-A": [
+      -0.35555555555555557,
+      0.3888888888888889
+    ],
+    "C-B": [
+      -0.43333333333333335,
+      0.3333333333333333
+    ],
+    "C-D": [
+      -0.4444444444444444,
+      0.35555555555555557
+    ]
+  },
+  "unscored_bounds": {
+    "B-A": [
+      0.03333333333333333,
+      0.03333333333333333
+    ],
+    "C-B": [
+      -0.07777777777777778,
+      -0.07777777777777778
+    ],
+    "C-D": [
+      -0.05555555555555555,
+      -0.05555555555555555
+    ]
+  }
+}

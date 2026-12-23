@@ -1,0 +1,14 @@
+.venv*/
+**/[Kk][Ee][Yy][Ss]/
+.env
+.env.*
+*.key
+*.pem
+*.p12
+*.pfx
+*api_key*
+*api-key*
+*credentials*.json
+__pycache__/
+/conferences/
+/study/

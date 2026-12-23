@@ -1,0 +1,51 @@
+{
+  "python": "3.11.0",
+  "matplotlib": "3.7.2",
+  "luna_closure": {
+    "reason": "all_slots_terminal"
+  },
+  "inputs_sha256": {
+    "reproduction_data/main_luna_codex_v1/analysis/stage_results.json": "be3559101116191f4f8a99e7c2faf69bfb7c22b6e0129182d5b83e433c725795",
+    "reproduction_data/main_gemini_v1/stage_results.json": "41216a020f82247045a41ef5a009bcb40ebcbff80097ba10147d66301bcc541c",
+    "reproduction_data/main_luna_codex_v1/analysis/main_analysis.json": "cd50690fa7798084b5171bc51a1bd4fa76691a70a0bea5fafca914c6dc8a1d21",
+    "reproduction_data/main_luna_codex_v1/analysis/sensitivity.json": "b529825ec9dfd276abca81a55117c8f5b7efae085cd6a754cb44d7eab3e7b843",
+    "reproduction_data/main_luna_codex_v1/analysis/case_inclusion.json": "d56149c7b9d034c95a3839b174f0b1e29ec2b1ac60a6c201a554ae9570e90d3d",
+    "reproduction_data/main_luna_codex_v1/analysis/usage.json": "5523086037ec6401447abec296cf5ad402e02d85a596a1d0d27ebddbde17ef00",
+    "reproduction_data/main_luna_codex_v1/analysis/model_comparison.json": "7c134609de8b6c4b3750ce8f535cbc42fad6bb85fd98d9f95d098d022431801b",
+    "reproduction_data/main_luna_codex_v1/analysis/restriction_audit.json": "1b752d6a8c955a40fabd8b16f84843493fcdfdc0921357499893f665a83c805f",
+    "reproduction_data/main_luna_codex_v1/protocol/closure.json": "a1dd86dd3caecc6bcfac38cd39ba1f1da460c62825badd79f8b5eb1e8c47940a"
+  },
+  "table_rows": {
+    "route_metrics": 16,
+    "paired_effects": 24,
+    "paired_pass_crosstabs": 18,
+    "coverage": 4,
+    "bc_inclusion_by_source_repeat": 21,
+    "route_metrics_by_source_or_repeat": 48,
+    "task_repeat_passes": 240,
+    "panel_pass_rates": 12,
+    "panel_paired_effects": 18,
+    "panel_transitions": 16,
+    "robustness_effects": 28,
+    "robustness_pass_rates": 28,
+    "missing_and_error_bounds": 6,
+    "leave_one_task_out": 98,
+    "matched_model_setups": 8,
+    "archived_model_effects": 17,
+    "gemini_route_metrics": 4,
+    "stage_usage": 12,
+    "token_fields": 60,
+    "rewrite_scan": 2
+  },
+  "luna_primary_blocks": 81,
+  "luna_all_blocks": 90,
+  "figure_stems": [
+    "01_assertion_outcomes",
+    "02_paired_effects",
+    "03_candidate_panel_sensitivity",
+    "04_tokens_and_quality",
+    "05_matched_model_setups",
+    "06_leave_one_task_out",
+    "07_paired_error_coverage"
+  ]
+}

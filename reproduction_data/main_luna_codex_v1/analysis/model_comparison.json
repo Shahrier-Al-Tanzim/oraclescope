@@ -1,0 +1,750 @@
+{
+  "common_executable_B_C_blocks": [
+    [
+      "MAIN-AtCoder-abc395_a",
+      3
+    ],
+    [
+      "MAIN-LeetCode-140",
+      1
+    ],
+    [
+      "MAIN-LeetCode-140",
+      2
+    ],
+    [
+      "MAIN-LeetCode-1489",
+      1
+    ],
+    [
+      "MAIN-LeetCode-1489",
+      2
+    ],
+    [
+      "MAIN-LeetCode-1489",
+      3
+    ],
+    [
+      "MAIN-LeetCode-17",
+      1
+    ],
+    [
+      "MAIN-LeetCode-17",
+      2
+    ],
+    [
+      "MAIN-LeetCode-17",
+      3
+    ],
+    [
+      "MAIN-LeetCode-187",
+      3
+    ],
+    [
+      "MAIN-LeetCode-2092",
+      1
+    ],
+    [
+      "MAIN-LeetCode-2092",
+      2
+    ],
+    [
+      "MAIN-LeetCode-2092",
+      3
+    ],
+    [
+      "MAIN-LeetCode-2115",
+      1
+    ],
+    [
+      "MAIN-LeetCode-2115",
+      2
+    ],
+    [
+      "MAIN-LeetCode-2115",
+      3
+    ],
+    [
+      "MAIN-LeetCode-2456",
+      2
+    ],
+    [
+      "MAIN-LeetCode-2456",
+      3
+    ],
+    [
+      "MAIN-LeetCode-301",
+      1
+    ],
+    [
+      "MAIN-LeetCode-301",
+      2
+    ],
+    [
+      "MAIN-LeetCode-301",
+      3
+    ],
+    [
+      "MAIN-LeetCode-310",
+      1
+    ],
+    [
+      "MAIN-LeetCode-310",
+      2
+    ],
+    [
+      "MAIN-LeetCode-310",
+      3
+    ],
+    [
+      "MAIN-LeetCode-368",
+      1
+    ],
+    [
+      "MAIN-LeetCode-368",
+      3
+    ],
+    [
+      "MAIN-LeetCode-599",
+      2
+    ],
+    [
+      "MAIN-LeetCode-784",
+      1
+    ],
+    [
+      "MAIN-LeetCode-784",
+      2
+    ],
+    [
+      "MAIN-LeetCode-784",
+      3
+    ],
+    [
+      "MAIN-LeetCode-811",
+      3
+    ],
+    [
+      "MAIN-LeetCode-916",
+      3
+    ],
+    [
+      "MAIN-LeetCode-927",
+      2
+    ]
+  ],
+  "common_set": {
+    "C_minus_B_false_rejection": {
+      "Gemini": {
+        "blocks": 33,
+        "ci95": [
+          -0.17708333333333331,
+          0.03125000000000001
+        ],
+        "estimate": -0.06249999999999999,
+        "nonzero_tasks": 4,
+        "p_value": 0.375,
+        "task_differences": {
+          "MAIN-AtCoder-abc395_a": -0.6666666666666666,
+          "MAIN-LeetCode-140": 0.0,
+          "MAIN-LeetCode-1489": 0.0,
+          "MAIN-LeetCode-17": 0.0,
+          "MAIN-LeetCode-187": 0.0,
+          "MAIN-LeetCode-2092": 0.0,
+          "MAIN-LeetCode-2115": 0.0,
+          "MAIN-LeetCode-2456": 0.0,
+          "MAIN-LeetCode-301": -0.16666666666666666,
+          "MAIN-LeetCode-310": 0.0,
+          "MAIN-LeetCode-368": 0.0,
+          "MAIN-LeetCode-599": 0.0,
+          "MAIN-LeetCode-784": 0.0,
+          "MAIN-LeetCode-811": 0.0,
+          "MAIN-LeetCode-916": -0.5,
+          "MAIN-LeetCode-927": 0.33333333333333337
+        },
+        "tasks": 16
+      },
+      "Luna": {
+        "blocks": 33,
+        "ci95": [
+          -0.10416666666666666,
+          0.20833333333333334
+        ],
+        "estimate": 0.04166666666666667,
+        "nonzero_tasks": 3,
+        "p_value": 0.75,
+        "task_differences": {
+          "MAIN-AtCoder-abc395_a": -0.6666666666666666,
+          "MAIN-LeetCode-140": 0.0,
+          "MAIN-LeetCode-1489": 0.0,
+          "MAIN-LeetCode-17": 0.3333333333333333,
+          "MAIN-LeetCode-187": 0.0,
+          "MAIN-LeetCode-2092": 0.0,
+          "MAIN-LeetCode-2115": 0.0,
+          "MAIN-LeetCode-2456": 0.0,
+          "MAIN-LeetCode-301": 0.0,
+          "MAIN-LeetCode-310": 0.0,
+          "MAIN-LeetCode-368": 0.0,
+          "MAIN-LeetCode-599": 0.0,
+          "MAIN-LeetCode-784": 0.0,
+          "MAIN-LeetCode-811": 1.0,
+          "MAIN-LeetCode-916": 0.0,
+          "MAIN-LeetCode-927": 0.0
+        },
+        "tasks": 16
+      },
+      "interaction": {
+        "blocks": 33,
+        "ci95": [
+          -0.020833333333333336,
+          0.2604166666666667
+        ],
+        "estimate": 0.10416666666666666,
+        "nonzero_tasks": 5,
+        "p_value": 0.25,
+        "task_differences": {
+          "MAIN-AtCoder-abc395_a": 0.0,
+          "MAIN-LeetCode-140": 0.0,
+          "MAIN-LeetCode-1489": 0.0,
+          "MAIN-LeetCode-17": 0.3333333333333333,
+          "MAIN-LeetCode-187": 0.0,
+          "MAIN-LeetCode-2092": 0.0,
+          "MAIN-LeetCode-2115": 0.0,
+          "MAIN-LeetCode-2456": 0.0,
+          "MAIN-LeetCode-301": 0.16666666666666666,
+          "MAIN-LeetCode-310": 0.0,
+          "MAIN-LeetCode-368": 0.0,
+          "MAIN-LeetCode-599": 0.0,
+          "MAIN-LeetCode-784": 0.0,
+          "MAIN-LeetCode-811": 1.0,
+          "MAIN-LeetCode-916": 0.5,
+          "MAIN-LeetCode-927": -0.33333333333333337
+        },
+        "tasks": 16
+      }
+    },
+    "C_minus_B_invalid_acceptance": {
+      "Gemini": {
+        "blocks": 33,
+        "ci95": [
+          0.0,
+          0.1111111111111111
+        ],
+        "estimate": 0.048611111111111105,
+        "nonzero_tasks": 5,
+        "p_value": 0.25,
+        "task_differences": {
+          "MAIN-AtCoder-abc395_a": 0.3333333333333333,
+          "MAIN-LeetCode-140": 0.0,
+          "MAIN-LeetCode-1489": 0.0,
+          "MAIN-LeetCode-17": 0.1111111111111111,
+          "MAIN-LeetCode-187": 0.0,
+          "MAIN-LeetCode-2092": 0.0,
+          "MAIN-LeetCode-2115": 0.0,
+          "MAIN-LeetCode-2456": 0.0,
+          "MAIN-LeetCode-301": 0.1111111111111111,
+          "MAIN-LeetCode-310": 0.0,
+          "MAIN-LeetCode-368": 0.0,
+          "MAIN-LeetCode-599": 0.0,
+          "MAIN-LeetCode-784": -0.1111111111111111,
+          "MAIN-LeetCode-811": 0.0,
+          "MAIN-LeetCode-916": 0.3333333333333333,
+          "MAIN-LeetCode-927": 0.0
+        },
+        "tasks": 16
+      },
+      "Luna": {
+        "blocks": 33,
+        "ci95": [
+          -0.048611111111111105,
+          0.06944444444444445
+        ],
+        "estimate": 0.013888888888888888,
+        "nonzero_tasks": 4,
+        "p_value": 0.75,
+        "task_differences": {
+          "MAIN-AtCoder-abc395_a": 0.0,
+          "MAIN-LeetCode-140": 0.0,
+          "MAIN-LeetCode-1489": 0.0,
+          "MAIN-LeetCode-17": 0.0,
+          "MAIN-LeetCode-187": 0.3333333333333333,
+          "MAIN-LeetCode-2092": 0.0,
+          "MAIN-LeetCode-2115": 0.0,
+          "MAIN-LeetCode-2456": 0.0,
+          "MAIN-LeetCode-301": 0.1111111111111111,
+          "MAIN-LeetCode-310": 0.0,
+          "MAIN-LeetCode-368": 0.0,
+          "MAIN-LeetCode-599": -0.3333333333333333,
+          "MAIN-LeetCode-784": 0.1111111111111111,
+          "MAIN-LeetCode-811": 0.0,
+          "MAIN-LeetCode-916": 0.0,
+          "MAIN-LeetCode-927": 0.0
+        },
+        "tasks": 16
+      },
+      "interaction": {
+        "blocks": 33,
+        "ci95": [
+          -0.125,
+          0.048611111111111105
+        ],
+        "estimate": -0.034722222222222224,
+        "nonzero_tasks": 6,
+        "p_value": 0.5,
+        "task_differences": {
+          "MAIN-AtCoder-abc395_a": -0.3333333333333333,
+          "MAIN-LeetCode-140": 0.0,
+          "MAIN-LeetCode-1489": 0.0,
+          "MAIN-LeetCode-17": -0.1111111111111111,
+          "MAIN-LeetCode-187": 0.3333333333333333,
+          "MAIN-LeetCode-2092": 0.0,
+          "MAIN-LeetCode-2115": 0.0,
+          "MAIN-LeetCode-2456": 0.0,
+          "MAIN-LeetCode-301": 0.0,
+          "MAIN-LeetCode-310": 0.0,
+          "MAIN-LeetCode-368": 0.0,
+          "MAIN-LeetCode-599": -0.3333333333333333,
+          "MAIN-LeetCode-784": 0.2222222222222222,
+          "MAIN-LeetCode-811": 0.0,
+          "MAIN-LeetCode-916": -0.3333333333333333,
+          "MAIN-LeetCode-927": 0.0
+        },
+        "tasks": 16
+      }
+    },
+    "C_minus_D_full_pass": {
+      "Gemini": {
+        "blocks": 90,
+        "ci95": [
+          -0.05555555555555555,
+          0.05555555555555555
+        ],
+        "estimate": 0.0,
+        "nonzero_tasks": 6,
+        "p_value": 1.0,
+        "task_differences": {
+          "MAIN-AtCoder-abc395_a": 0,
+          "MAIN-AtCoder-abc396_e": 0,
+          "MAIN-AtCoder-arc191_c": 0,
+          "MAIN-LeetCode-140": 0.3333333333333333,
+          "MAIN-LeetCode-1489": 0.3333333333333333,
+          "MAIN-LeetCode-17": -0.3333333333333333,
+          "MAIN-LeetCode-187": 0,
+          "MAIN-LeetCode-2092": 0,
+          "MAIN-LeetCode-2115": 0,
+          "MAIN-LeetCode-216": 0,
+          "MAIN-LeetCode-2392": 0,
+          "MAIN-LeetCode-241": 0,
+          "MAIN-LeetCode-2456": -0.3333333333333333,
+          "MAIN-LeetCode-301": 0,
+          "MAIN-LeetCode-310": 0,
+          "MAIN-LeetCode-349": 0,
+          "MAIN-LeetCode-368": 0,
+          "MAIN-LeetCode-39": 0,
+          "MAIN-LeetCode-46": 0,
+          "MAIN-LeetCode-49": 0,
+          "MAIN-LeetCode-491": 0,
+          "MAIN-LeetCode-599": 0,
+          "MAIN-LeetCode-721": 0,
+          "MAIN-LeetCode-77": 0,
+          "MAIN-LeetCode-78": 0,
+          "MAIN-LeetCode-784": 0.3333333333333333,
+          "MAIN-LeetCode-797": 0,
+          "MAIN-LeetCode-811": -0.3333333333333333,
+          "MAIN-LeetCode-916": 0,
+          "MAIN-LeetCode-927": 0
+        },
+        "tasks": 30
+      },
+      "Luna": {
+        "blocks": 90,
+        "ci95": [
+          -0.14444444444444443,
+          0.03333333333333333
+        ],
+        "estimate": -0.05555555555555555,
+        "nonzero_tasks": 14,
+        "p_value": 0.336669921875,
+        "task_differences": {
+          "MAIN-AtCoder-abc395_a": -0.3333333333333333,
+          "MAIN-AtCoder-abc396_e": 0,
+          "MAIN-AtCoder-arc191_c": -0.3333333333333333,
+          "MAIN-LeetCode-140": 0.3333333333333333,
+          "MAIN-LeetCode-1489": 0,
+          "MAIN-LeetCode-17": -0.3333333333333333,
+          "MAIN-LeetCode-187": -0.6666666666666666,
+          "MAIN-LeetCode-2092": 0,
+          "MAIN-LeetCode-2115": 0,
+          "MAIN-LeetCode-216": 0,
+          "MAIN-LeetCode-2392": 0.3333333333333333,
+          "MAIN-LeetCode-241": -0.3333333333333333,
+          "MAIN-LeetCode-2456": 0,
+          "MAIN-LeetCode-301": -0.3333333333333333,
+          "MAIN-LeetCode-310": 0,
+          "MAIN-LeetCode-349": -0.3333333333333333,
+          "MAIN-LeetCode-368": 0,
+          "MAIN-LeetCode-39": 0,
+          "MAIN-LeetCode-46": 0,
+          "MAIN-LeetCode-49": 0.3333333333333333,
+          "MAIN-LeetCode-491": 0,
+          "MAIN-LeetCode-599": 0.3333333333333333,
+          "MAIN-LeetCode-721": 0,
+          "MAIN-LeetCode-77": 0,
+          "MAIN-LeetCode-78": 0,
+          "MAIN-LeetCode-784": 0.3333333333333333,
+          "MAIN-LeetCode-797": 0,
+          "MAIN-LeetCode-811": -0.3333333333333333,
+          "MAIN-LeetCode-916": 0,
+          "MAIN-LeetCode-927": -0.3333333333333333
+        },
+        "tasks": 30
+      },
+      "interaction": {
+        "blocks": 90,
+        "ci95": [
+          -0.14444444444444443,
+          0.02222222222222222
+        ],
+        "estimate": -0.05555555555555555,
+        "nonzero_tasks": 12,
+        "p_value": 0.30712890625,
+        "task_differences": {
+          "MAIN-AtCoder-abc395_a": -0.3333333333333333,
+          "MAIN-AtCoder-abc396_e": 0,
+          "MAIN-AtCoder-arc191_c": -0.3333333333333333,
+          "MAIN-LeetCode-140": 0,
+          "MAIN-LeetCode-1489": -0.3333333333333333,
+          "MAIN-LeetCode-17": 0,
+          "MAIN-LeetCode-187": -0.6666666666666666,
+          "MAIN-LeetCode-2092": 0,
+          "MAIN-LeetCode-2115": 0,
+          "MAIN-LeetCode-216": 0,
+          "MAIN-LeetCode-2392": 0.3333333333333333,
+          "MAIN-LeetCode-241": -0.3333333333333333,
+          "MAIN-LeetCode-2456": 0.3333333333333333,
+          "MAIN-LeetCode-301": -0.3333333333333333,
+          "MAIN-LeetCode-310": 0,
+          "MAIN-LeetCode-349": -0.3333333333333333,
+          "MAIN-LeetCode-368": 0,
+          "MAIN-LeetCode-39": 0,
+          "MAIN-LeetCode-46": 0,
+          "MAIN-LeetCode-49": 0.3333333333333333,
+          "MAIN-LeetCode-491": 0,
+          "MAIN-LeetCode-599": 0.3333333333333333,
+          "MAIN-LeetCode-721": 0,
+          "MAIN-LeetCode-77": 0,
+          "MAIN-LeetCode-78": 0,
+          "MAIN-LeetCode-784": 0,
+          "MAIN-LeetCode-797": 0,
+          "MAIN-LeetCode-811": 0,
+          "MAIN-LeetCode-916": 0,
+          "MAIN-LeetCode-927": -0.3333333333333333
+        },
+        "tasks": 30
+      }
+    }
+  },
+  "interpretation": "Exploratory matched-task provider and interface interactions",
+  "within_system_original": {
+    "Gemini": {
+      "B_minus_A_full_pass": {
+        "blocks": 90,
+        "ci95": [
+          -0.04444444444444444,
+          0.09999999999999999
+        ],
+        "estimate": 0.02222222222222222,
+        "nonzero_tasks": 6,
+        "p_value": 0.78125,
+        "task_differences": {
+          "MAIN-AtCoder-abc395_a": 0,
+          "MAIN-AtCoder-abc396_e": 0.3333333333333333,
+          "MAIN-AtCoder-arc191_c": -0.3333333333333333,
+          "MAIN-LeetCode-140": 0,
+          "MAIN-LeetCode-1489": 0.6666666666666666,
+          "MAIN-LeetCode-17": 0,
+          "MAIN-LeetCode-187": 0,
+          "MAIN-LeetCode-2092": 0,
+          "MAIN-LeetCode-2115": 0,
+          "MAIN-LeetCode-216": 0,
+          "MAIN-LeetCode-2392": 0.6666666666666666,
+          "MAIN-LeetCode-241": 0,
+          "MAIN-LeetCode-2456": 0,
+          "MAIN-LeetCode-301": 0,
+          "MAIN-LeetCode-310": 0,
+          "MAIN-LeetCode-349": 0,
+          "MAIN-LeetCode-368": -0.3333333333333333,
+          "MAIN-LeetCode-39": 0,
+          "MAIN-LeetCode-46": 0,
+          "MAIN-LeetCode-49": 0,
+          "MAIN-LeetCode-491": 0,
+          "MAIN-LeetCode-599": 0,
+          "MAIN-LeetCode-721": 0,
+          "MAIN-LeetCode-77": 0,
+          "MAIN-LeetCode-78": 0,
+          "MAIN-LeetCode-784": -0.3333333333333333,
+          "MAIN-LeetCode-797": 0,
+          "MAIN-LeetCode-811": 0,
+          "MAIN-LeetCode-916": 0,
+          "MAIN-LeetCode-927": 0
+        },
+        "tasks": 30
+      },
+      "C_minus_B_false_rejection": {
+        "blocks": 35,
+        "ci95": [
+          -0.1764705882352941,
+          0.02941176470588236
+        ],
+        "estimate": -0.0588235294117647,
+        "nonzero_tasks": 4,
+        "p_value": 0.375,
+        "task_differences": {
+          "MAIN-AtCoder-abc395_a": -0.6666666666666666,
+          "MAIN-AtCoder-abc396_e": 0.0,
+          "MAIN-LeetCode-140": 0.0,
+          "MAIN-LeetCode-1489": 0.0,
+          "MAIN-LeetCode-17": 0.0,
+          "MAIN-LeetCode-187": 0.0,
+          "MAIN-LeetCode-2092": 0.0,
+          "MAIN-LeetCode-2115": 0.0,
+          "MAIN-LeetCode-2456": 0.0,
+          "MAIN-LeetCode-301": -0.16666666666666666,
+          "MAIN-LeetCode-310": 0.0,
+          "MAIN-LeetCode-368": 0.0,
+          "MAIN-LeetCode-599": 0.0,
+          "MAIN-LeetCode-784": 0.0,
+          "MAIN-LeetCode-811": 0.0,
+          "MAIN-LeetCode-916": -0.5,
+          "MAIN-LeetCode-927": 0.33333333333333337
+        },
+        "tasks": 17
+      },
+      "C_minus_B_invalid_acceptance": {
+        "blocks": 35,
+        "ci95": [
+          0.0,
+          0.1045751633986928
+        ],
+        "estimate": 0.0457516339869281,
+        "nonzero_tasks": 5,
+        "p_value": 0.25,
+        "task_differences": {
+          "MAIN-AtCoder-abc395_a": 0.3333333333333333,
+          "MAIN-AtCoder-abc396_e": 0.0,
+          "MAIN-LeetCode-140": 0.0,
+          "MAIN-LeetCode-1489": 0.0,
+          "MAIN-LeetCode-17": 0.1111111111111111,
+          "MAIN-LeetCode-187": 0.0,
+          "MAIN-LeetCode-2092": 0.0,
+          "MAIN-LeetCode-2115": 0.0,
+          "MAIN-LeetCode-2456": 0.0,
+          "MAIN-LeetCode-301": 0.1111111111111111,
+          "MAIN-LeetCode-310": 0.0,
+          "MAIN-LeetCode-368": 0.0,
+          "MAIN-LeetCode-599": 0.0,
+          "MAIN-LeetCode-784": -0.1111111111111111,
+          "MAIN-LeetCode-811": 0.0,
+          "MAIN-LeetCode-916": 0.3333333333333333,
+          "MAIN-LeetCode-927": 0.0
+        },
+        "tasks": 17
+      },
+      "C_minus_D_full_pass": {
+        "blocks": 90,
+        "ci95": [
+          -0.05555555555555555,
+          0.05555555555555555
+        ],
+        "estimate": 0.0,
+        "nonzero_tasks": 6,
+        "p_value": 1.0,
+        "task_differences": {
+          "MAIN-AtCoder-abc395_a": 0,
+          "MAIN-AtCoder-abc396_e": 0,
+          "MAIN-AtCoder-arc191_c": 0,
+          "MAIN-LeetCode-140": 0.3333333333333333,
+          "MAIN-LeetCode-1489": 0.3333333333333333,
+          "MAIN-LeetCode-17": -0.3333333333333333,
+          "MAIN-LeetCode-187": 0,
+          "MAIN-LeetCode-2092": 0,
+          "MAIN-LeetCode-2115": 0,
+          "MAIN-LeetCode-216": 0,
+          "MAIN-LeetCode-2392": 0,
+          "MAIN-LeetCode-241": 0,
+          "MAIN-LeetCode-2456": -0.3333333333333333,
+          "MAIN-LeetCode-301": 0,
+          "MAIN-LeetCode-310": 0,
+          "MAIN-LeetCode-349": 0,
+          "MAIN-LeetCode-368": 0,
+          "MAIN-LeetCode-39": 0,
+          "MAIN-LeetCode-46": 0,
+          "MAIN-LeetCode-49": 0,
+          "MAIN-LeetCode-491": 0,
+          "MAIN-LeetCode-599": 0,
+          "MAIN-LeetCode-721": 0,
+          "MAIN-LeetCode-77": 0,
+          "MAIN-LeetCode-78": 0,
+          "MAIN-LeetCode-784": 0.3333333333333333,
+          "MAIN-LeetCode-797": 0,
+          "MAIN-LeetCode-811": -0.3333333333333333,
+          "MAIN-LeetCode-916": 0,
+          "MAIN-LeetCode-927": 0
+        },
+        "tasks": 30
+      }
+    },
+    "Luna": {
+      "B_minus_A_full_pass": {
+        "blocks": 90,
+        "ci95": [
+          -0.04444444444444444,
+          0.1111111111111111
+        ],
+        "estimate": 0.03333333333333333,
+        "nonzero_tasks": 9,
+        "p_value": 0.6171875,
+        "task_differences": {
+          "MAIN-AtCoder-abc395_a": 0,
+          "MAIN-AtCoder-abc396_e": 0.3333333333333333,
+          "MAIN-AtCoder-arc191_c": -0.3333333333333333,
+          "MAIN-LeetCode-140": 0.3333333333333333,
+          "MAIN-LeetCode-1489": 0,
+          "MAIN-LeetCode-17": 0,
+          "MAIN-LeetCode-187": 0,
+          "MAIN-LeetCode-2092": 0,
+          "MAIN-LeetCode-2115": 0,
+          "MAIN-LeetCode-216": 0,
+          "MAIN-LeetCode-2392": 0,
+          "MAIN-LeetCode-241": 0,
+          "MAIN-LeetCode-2456": 0,
+          "MAIN-LeetCode-301": 0.3333333333333333,
+          "MAIN-LeetCode-310": 0,
+          "MAIN-LeetCode-349": -0.6666666666666666,
+          "MAIN-LeetCode-368": 0,
+          "MAIN-LeetCode-39": 0,
+          "MAIN-LeetCode-46": 0,
+          "MAIN-LeetCode-49": 0.6666666666666666,
+          "MAIN-LeetCode-491": 0,
+          "MAIN-LeetCode-599": 0,
+          "MAIN-LeetCode-721": 0,
+          "MAIN-LeetCode-77": 0.3333333333333333,
+          "MAIN-LeetCode-78": 0,
+          "MAIN-LeetCode-784": 0.3333333333333333,
+          "MAIN-LeetCode-797": 0,
+          "MAIN-LeetCode-811": -0.3333333333333333,
+          "MAIN-LeetCode-916": 0,
+          "MAIN-LeetCode-927": 0
+        },
+        "tasks": 30
+      },
+      "C_minus_B_false_rejection": {
+        "blocks": 49,
+        "ci95": [
+          0.0,
+          0.19298245614035087
+        ],
+        "estimate": 0.07017543859649122,
+        "nonzero_tasks": 2,
+        "p_value": 0.5,
+        "task_differences": {
+          "MAIN-AtCoder-abc395_a": 0.0,
+          "MAIN-AtCoder-abc396_e": 0.0,
+          "MAIN-AtCoder-arc191_c": 0.0,
+          "MAIN-LeetCode-140": 0.0,
+          "MAIN-LeetCode-1489": 0.0,
+          "MAIN-LeetCode-17": 0.3333333333333333,
+          "MAIN-LeetCode-187": 0.0,
+          "MAIN-LeetCode-2092": 0.0,
+          "MAIN-LeetCode-2115": 0.0,
+          "MAIN-LeetCode-2392": 0.0,
+          "MAIN-LeetCode-2456": 0.0,
+          "MAIN-LeetCode-301": 0.0,
+          "MAIN-LeetCode-310": 0.0,
+          "MAIN-LeetCode-368": 0.0,
+          "MAIN-LeetCode-599": 0.0,
+          "MAIN-LeetCode-784": 0.0,
+          "MAIN-LeetCode-811": 1.0,
+          "MAIN-LeetCode-916": 0.0,
+          "MAIN-LeetCode-927": 0.0
+        },
+        "tasks": 19
+      },
+      "C_minus_B_invalid_acceptance": {
+        "blocks": 49,
+        "ci95": [
+          -0.005847953216374269,
+          0.05263157894736842
+        ],
+        "estimate": 0.023391812865497075,
+        "nonzero_tasks": 5,
+        "p_value": 0.3125,
+        "task_differences": {
+          "MAIN-AtCoder-abc395_a": 0.0,
+          "MAIN-AtCoder-abc396_e": 0.0,
+          "MAIN-AtCoder-arc191_c": 0.0,
+          "MAIN-LeetCode-140": 0.0,
+          "MAIN-LeetCode-1489": 0.0,
+          "MAIN-LeetCode-17": 0.0,
+          "MAIN-LeetCode-187": 0.2222222222222222,
+          "MAIN-LeetCode-2092": 0.0,
+          "MAIN-LeetCode-2115": 0.0,
+          "MAIN-LeetCode-2392": 0.0,
+          "MAIN-LeetCode-2456": 0.0,
+          "MAIN-LeetCode-301": 0.1111111111111111,
+          "MAIN-LeetCode-310": 0.0,
+          "MAIN-LeetCode-368": 0.0,
+          "MAIN-LeetCode-599": -0.1111111111111111,
+          "MAIN-LeetCode-784": 0.1111111111111111,
+          "MAIN-LeetCode-811": 0.0,
+          "MAIN-LeetCode-916": 0.0,
+          "MAIN-LeetCode-927": 0.1111111111111111
+        },
+        "tasks": 19
+      },
+      "C_minus_D_full_pass": {
+        "blocks": 90,
+        "ci95": [
+          -0.14444444444444443,
+          0.03333333333333333
+        ],
+        "estimate": -0.05555555555555555,
+        "nonzero_tasks": 14,
+        "p_value": 0.336669921875,
+        "task_differences": {
+          "MAIN-AtCoder-abc395_a": -0.3333333333333333,
+          "MAIN-AtCoder-abc396_e": 0,
+          "MAIN-AtCoder-arc191_c": -0.3333333333333333,
+          "MAIN-LeetCode-140": 0.3333333333333333,
+          "MAIN-LeetCode-1489": 0,
+          "MAIN-LeetCode-17": -0.3333333333333333,
+          "MAIN-LeetCode-187": -0.6666666666666666,
+          "MAIN-LeetCode-2092": 0,
+          "MAIN-LeetCode-2115": 0,
+          "MAIN-LeetCode-216": 0,
+          "MAIN-LeetCode-2392": 0.3333333333333333,
+          "MAIN-LeetCode-241": -0.3333333333333333,
+          "MAIN-LeetCode-2456": 0,
+          "MAIN-LeetCode-301": -0.3333333333333333,
+          "MAIN-LeetCode-310": 0,
+          "MAIN-LeetCode-349": -0.3333333333333333,
+          "MAIN-LeetCode-368": 0,
+          "MAIN-LeetCode-39": 0,
+          "MAIN-LeetCode-46": 0,
+          "MAIN-LeetCode-49": 0.3333333333333333,
+          "MAIN-LeetCode-491": 0,
+          "MAIN-LeetCode-599": 0.3333333333333333,
+          "MAIN-LeetCode-721": 0,
+          "MAIN-LeetCode-77": 0,
+          "MAIN-LeetCode-78": 0,
+          "MAIN-LeetCode-784": 0.3333333333333333,
+          "MAIN-LeetCode-797": 0,
+          "MAIN-LeetCode-811": -0.3333333333333333,
+          "MAIN-LeetCode-916": 0,
+          "MAIN-LeetCode-927": -0.3333333333333333
+        },
+        "tasks": 30
+      }
+    }
+  }
+}

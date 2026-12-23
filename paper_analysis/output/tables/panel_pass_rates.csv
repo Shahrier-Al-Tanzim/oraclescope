@@ -1,0 +1,13 @@
+panel,route,scheduled,full_pass,full_pass_pct
+original,A,90,44,48.888888888888886
+original,B,90,47,52.22222222222223
+original,C,90,40,44.44444444444444
+original,D,90,45,50.0
+remove_null_candidate,A,90,73,81.11111111111111
+remove_null_candidate,B,90,71,78.88888888888889
+remove_null_candidate,C,90,69,76.66666666666667
+remove_null_candidate,D,90,77,85.55555555555556
+replace_null_candidate,A,90,73,81.11111111111111
+replace_null_candidate,B,90,71,78.88888888888889
+replace_null_candidate,C,90,69,76.66666666666667
+replace_null_candidate,D,90,77,85.55555555555556

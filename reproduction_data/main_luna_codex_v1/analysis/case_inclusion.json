@@ -1,0 +1,993 @@
+[
+  {
+    "B": "error",
+    "C": "executable",
+    "case": "MAIN-LeetCode-349",
+    "eligible": false,
+    "reasoning_efforts": [
+      "medium"
+    ],
+    "round": 1,
+    "source": "LeetCode-public-statement"
+  },
+  {
+    "B": "error",
+    "C": "error",
+    "case": "MAIN-LeetCode-721",
+    "eligible": false,
+    "reasoning_efforts": [
+      "medium"
+    ],
+    "round": 1,
+    "source": "LeetCode-public-statement"
+  },
+  {
+    "B": "executable",
+    "C": "executable",
+    "case": "MAIN-LeetCode-140",
+    "eligible": true,
+    "reasoning_efforts": [
+      "medium"
+    ],
+    "round": 1,
+    "source": "LeetCode-public-statement"
+  },
+  {
+    "B": "executable",
+    "C": "error",
+    "case": "MAIN-LeetCode-811",
+    "eligible": false,
+    "reasoning_efforts": [
+      "medium"
+    ],
+    "round": 1,
+    "source": "LeetCode-public-statement"
+  },
+  {
+    "B": "executable",
+    "C": "executable",
+    "case": "MAIN-LeetCode-599",
+    "eligible": true,
+    "reasoning_efforts": [
+      "medium"
+    ],
+    "round": 1,
+    "source": "LeetCode-public-statement"
+  },
+  {
+    "B": "executable",
+    "C": "executable",
+    "case": "MAIN-LeetCode-301",
+    "eligible": true,
+    "reasoning_efforts": [
+      "medium"
+    ],
+    "round": 1,
+    "source": "LeetCode-public-statement"
+  },
+  {
+    "B": "error",
+    "C": "error",
+    "case": "MAIN-LeetCode-797",
+    "eligible": false,
+    "reasoning_efforts": [
+      "medium"
+    ],
+    "round": 1,
+    "source": "LeetCode-public-statement"
+  },
+  {
+    "B": "executable",
+    "C": "error",
+    "case": "MAIN-AtCoder-arc191_c",
+    "eligible": false,
+    "reasoning_efforts": [
+      "medium"
+    ],
+    "round": 1,
+    "source": "ClarifyCodeBench"
+  },
+  {
+    "B": "error",
+    "C": "error",
+    "case": "MAIN-AtCoder-abc396_e",
+    "eligible": false,
+    "reasoning_efforts": [
+      "medium",
+      "xhigh"
+    ],
+    "round": 1,
+    "source": "ClarifyCodeBench"
+  },
+  {
+    "B": "executable",
+    "C": "executable",
+    "case": "MAIN-LeetCode-927",
+    "eligible": true,
+    "reasoning_efforts": [
+      "xhigh"
+    ],
+    "round": 1,
+    "source": "VALTEST"
+  },
+  {
+    "B": "executable",
+    "C": "executable",
+    "case": "MAIN-LeetCode-2115",
+    "eligible": true,
+    "reasoning_efforts": [
+      "xhigh"
+    ],
+    "round": 1,
+    "source": "VALTEST"
+  },
+  {
+    "B": "executable",
+    "C": "executable",
+    "case": "MAIN-LeetCode-310",
+    "eligible": true,
+    "reasoning_efforts": [
+      "xhigh"
+    ],
+    "round": 1,
+    "source": "VALTEST"
+  },
+  {
+    "B": "executable",
+    "C": "executable",
+    "case": "MAIN-LeetCode-368",
+    "eligible": true,
+    "reasoning_efforts": [
+      "xhigh"
+    ],
+    "round": 1,
+    "source": "LeetCode-public-statement"
+  },
+  {
+    "B": "executable",
+    "C": "executable",
+    "case": "MAIN-LeetCode-2392",
+    "eligible": true,
+    "reasoning_efforts": [
+      "xhigh"
+    ],
+    "round": 1,
+    "source": "VALTEST"
+  },
+  {
+    "B": "executable",
+    "C": "executable",
+    "case": "MAIN-LeetCode-2456",
+    "eligible": true,
+    "reasoning_efforts": [
+      "xhigh"
+    ],
+    "round": 1,
+    "source": "VALTEST"
+  },
+  {
+    "B": "executable",
+    "C": "executable",
+    "case": "MAIN-AtCoder-abc395_a",
+    "eligible": true,
+    "reasoning_efforts": [
+      "xhigh"
+    ],
+    "round": 1,
+    "source": "ClarifyCodeBench"
+  },
+  {
+    "B": "executable",
+    "C": "executable",
+    "case": "MAIN-LeetCode-1489",
+    "eligible": true,
+    "reasoning_efforts": [
+      "xhigh"
+    ],
+    "round": 1,
+    "source": "VALTEST"
+  },
+  {
+    "B": "executable",
+    "C": "executable",
+    "case": "MAIN-LeetCode-187",
+    "eligible": true,
+    "reasoning_efforts": [
+      "xhigh"
+    ],
+    "round": 1,
+    "source": "LeetCode-public-statement"
+  },
+  {
+    "B": "executable",
+    "C": "error",
+    "case": "MAIN-LeetCode-49",
+    "eligible": false,
+    "reasoning_efforts": [
+      "xhigh"
+    ],
+    "round": 1,
+    "source": "LeetCode-public-statement"
+  },
+  {
+    "B": "error",
+    "C": "error",
+    "case": "MAIN-LeetCode-78",
+    "eligible": false,
+    "reasoning_efforts": [
+      "xhigh"
+    ],
+    "round": 1,
+    "source": "LeetCode-public-statement"
+  },
+  {
+    "B": "executable",
+    "C": "error",
+    "case": "MAIN-LeetCode-491",
+    "eligible": false,
+    "reasoning_efforts": [
+      "xhigh"
+    ],
+    "round": 1,
+    "source": "LeetCode-public-statement"
+  },
+  {
+    "B": "error",
+    "C": "executable",
+    "case": "MAIN-LeetCode-916",
+    "eligible": false,
+    "reasoning_efforts": [
+      "xhigh"
+    ],
+    "round": 1,
+    "source": "LeetCode-public-statement"
+  },
+  {
+    "B": "executable",
+    "C": "executable",
+    "case": "MAIN-LeetCode-2092",
+    "eligible": true,
+    "reasoning_efforts": [
+      "xhigh"
+    ],
+    "round": 1,
+    "source": "VALTEST"
+  },
+  {
+    "B": "error",
+    "C": "error",
+    "case": "MAIN-LeetCode-77",
+    "eligible": false,
+    "reasoning_efforts": [
+      "xhigh"
+    ],
+    "round": 1,
+    "source": "LeetCode-public-statement"
+  },
+  {
+    "B": "error",
+    "C": "error",
+    "case": "MAIN-LeetCode-46",
+    "eligible": false,
+    "reasoning_efforts": [
+      "xhigh"
+    ],
+    "round": 1,
+    "source": "LeetCode-public-statement"
+  },
+  {
+    "B": "executable",
+    "C": "executable",
+    "case": "MAIN-LeetCode-17",
+    "eligible": true,
+    "reasoning_efforts": [
+      "xhigh"
+    ],
+    "round": 1,
+    "source": "LeetCode-public-statement"
+  },
+  {
+    "B": "error",
+    "C": "error",
+    "case": "MAIN-LeetCode-241",
+    "eligible": false,
+    "reasoning_efforts": [
+      "xhigh"
+    ],
+    "round": 1,
+    "source": "LeetCode-public-statement"
+  },
+  {
+    "B": "executable",
+    "C": "executable",
+    "case": "MAIN-LeetCode-784",
+    "eligible": true,
+    "reasoning_efforts": [
+      "xhigh"
+    ],
+    "round": 1,
+    "source": "LeetCode-public-statement"
+  },
+  {
+    "B": "error",
+    "C": "error",
+    "case": "MAIN-LeetCode-216",
+    "eligible": false,
+    "reasoning_efforts": [
+      "xhigh"
+    ],
+    "round": 1,
+    "source": "LeetCode-public-statement"
+  },
+  {
+    "B": "error",
+    "C": "error",
+    "case": "MAIN-LeetCode-39",
+    "eligible": false,
+    "reasoning_efforts": [
+      "xhigh"
+    ],
+    "round": 1,
+    "source": "LeetCode-public-statement"
+  },
+  {
+    "B": "executable",
+    "C": "executable",
+    "case": "MAIN-AtCoder-arc191_c",
+    "eligible": true,
+    "reasoning_efforts": [
+      "xhigh"
+    ],
+    "round": 2,
+    "source": "ClarifyCodeBench"
+  },
+  {
+    "B": "executable",
+    "C": "executable",
+    "case": "MAIN-LeetCode-927",
+    "eligible": true,
+    "reasoning_efforts": [
+      "xhigh"
+    ],
+    "round": 2,
+    "source": "VALTEST"
+  },
+  {
+    "B": "executable",
+    "C": "executable",
+    "case": "MAIN-LeetCode-2092",
+    "eligible": true,
+    "reasoning_efforts": [
+      "xhigh"
+    ],
+    "round": 2,
+    "source": "VALTEST"
+  },
+  {
+    "B": "error",
+    "C": "error",
+    "case": "MAIN-LeetCode-721",
+    "eligible": false,
+    "reasoning_efforts": [
+      "xhigh"
+    ],
+    "round": 2,
+    "source": "LeetCode-public-statement"
+  },
+  {
+    "B": "executable",
+    "C": "executable",
+    "case": "MAIN-LeetCode-599",
+    "eligible": true,
+    "reasoning_efforts": [
+      "xhigh"
+    ],
+    "round": 2,
+    "source": "LeetCode-public-statement"
+  },
+  {
+    "B": "executable",
+    "C": "error",
+    "case": "MAIN-LeetCode-811",
+    "eligible": false,
+    "reasoning_efforts": [
+      "xhigh"
+    ],
+    "round": 2,
+    "source": "LeetCode-public-statement"
+  },
+  {
+    "B": "executable",
+    "C": "executable",
+    "case": "MAIN-LeetCode-1489",
+    "eligible": true,
+    "reasoning_efforts": [
+      "xhigh"
+    ],
+    "round": 2,
+    "source": "VALTEST"
+  },
+  {
+    "B": "executable",
+    "C": "executable",
+    "case": "MAIN-LeetCode-784",
+    "eligible": true,
+    "reasoning_efforts": [
+      "xhigh"
+    ],
+    "round": 2,
+    "source": "LeetCode-public-statement"
+  },
+  {
+    "B": "executable",
+    "C": "executable",
+    "case": "MAIN-LeetCode-301",
+    "eligible": true,
+    "reasoning_efforts": [
+      "xhigh"
+    ],
+    "round": 2,
+    "source": "LeetCode-public-statement"
+  },
+  {
+    "B": "executable",
+    "C": "executable",
+    "case": "MAIN-AtCoder-abc395_a",
+    "eligible": true,
+    "reasoning_efforts": [
+      "xhigh"
+    ],
+    "round": 2,
+    "source": "ClarifyCodeBench"
+  },
+  {
+    "B": "executable",
+    "C": "executable",
+    "case": "MAIN-LeetCode-140",
+    "eligible": true,
+    "reasoning_efforts": [
+      "xhigh"
+    ],
+    "round": 2,
+    "source": "LeetCode-public-statement"
+  },
+  {
+    "B": "error",
+    "C": "error",
+    "case": "MAIN-LeetCode-241",
+    "eligible": false,
+    "reasoning_efforts": [
+      "xhigh"
+    ],
+    "round": 2,
+    "source": "LeetCode-public-statement"
+  },
+  {
+    "B": "executable",
+    "C": "executable",
+    "case": "MAIN-AtCoder-abc396_e",
+    "eligible": true,
+    "reasoning_efforts": [
+      "xhigh"
+    ],
+    "round": 2,
+    "source": "ClarifyCodeBench"
+  },
+  {
+    "B": "executable",
+    "C": "executable",
+    "case": "MAIN-LeetCode-17",
+    "eligible": true,
+    "reasoning_efforts": [
+      "xhigh"
+    ],
+    "round": 2,
+    "source": "LeetCode-public-statement"
+  },
+  {
+    "B": "error",
+    "C": "error",
+    "case": "MAIN-LeetCode-39",
+    "eligible": false,
+    "reasoning_efforts": [
+      "xhigh"
+    ],
+    "round": 2,
+    "source": "LeetCode-public-statement"
+  },
+  {
+    "B": "executable",
+    "C": "executable",
+    "case": "MAIN-LeetCode-2392",
+    "eligible": true,
+    "reasoning_efforts": [
+      "xhigh"
+    ],
+    "round": 2,
+    "source": "VALTEST"
+  },
+  {
+    "B": "error",
+    "C": "error",
+    "case": "MAIN-LeetCode-916",
+    "eligible": false,
+    "reasoning_efforts": [
+      "xhigh"
+    ],
+    "round": 2,
+    "source": "LeetCode-public-statement"
+  },
+  {
+    "B": "executable",
+    "C": "error",
+    "case": "MAIN-LeetCode-77",
+    "eligible": false,
+    "reasoning_efforts": [
+      "xhigh"
+    ],
+    "round": 2,
+    "source": "LeetCode-public-statement"
+  },
+  {
+    "B": "executable",
+    "C": "executable",
+    "case": "MAIN-LeetCode-2115",
+    "eligible": true,
+    "reasoning_efforts": [
+      "xhigh"
+    ],
+    "round": 2,
+    "source": "VALTEST"
+  },
+  {
+    "B": "error",
+    "C": "error",
+    "case": "MAIN-LeetCode-491",
+    "eligible": false,
+    "reasoning_efforts": [
+      "xhigh"
+    ],
+    "round": 2,
+    "source": "LeetCode-public-statement"
+  },
+  {
+    "B": "executable",
+    "C": "executable",
+    "case": "MAIN-LeetCode-310",
+    "eligible": true,
+    "reasoning_efforts": [
+      "xhigh"
+    ],
+    "round": 2,
+    "source": "VALTEST"
+  },
+  {
+    "B": "error",
+    "C": "error",
+    "case": "MAIN-LeetCode-216",
+    "eligible": false,
+    "reasoning_efforts": [
+      "xhigh"
+    ],
+    "round": 2,
+    "source": "LeetCode-public-statement"
+  },
+  {
+    "B": "error",
+    "C": "executable",
+    "case": "MAIN-LeetCode-349",
+    "eligible": false,
+    "reasoning_efforts": [
+      "xhigh"
+    ],
+    "round": 2,
+    "source": "LeetCode-public-statement"
+  },
+  {
+    "B": "executable",
+    "C": "error",
+    "case": "MAIN-LeetCode-49",
+    "eligible": false,
+    "reasoning_efforts": [
+      "xhigh"
+    ],
+    "round": 2,
+    "source": "LeetCode-public-statement"
+  },
+  {
+    "B": "error",
+    "C": "error",
+    "case": "MAIN-LeetCode-46",
+    "eligible": false,
+    "reasoning_efforts": [
+      "xhigh"
+    ],
+    "round": 2,
+    "source": "LeetCode-public-statement"
+  },
+  {
+    "B": "executable",
+    "C": "executable",
+    "case": "MAIN-LeetCode-187",
+    "eligible": true,
+    "reasoning_efforts": [
+      "xhigh"
+    ],
+    "round": 2,
+    "source": "LeetCode-public-statement"
+  },
+  {
+    "B": "executable",
+    "C": "executable",
+    "case": "MAIN-LeetCode-368",
+    "eligible": true,
+    "reasoning_efforts": [
+      "xhigh"
+    ],
+    "round": 2,
+    "source": "LeetCode-public-statement"
+  },
+  {
+    "B": "error",
+    "C": "error",
+    "case": "MAIN-LeetCode-797",
+    "eligible": false,
+    "reasoning_efforts": [
+      "xhigh"
+    ],
+    "round": 2,
+    "source": "LeetCode-public-statement"
+  },
+  {
+    "B": "executable",
+    "C": "executable",
+    "case": "MAIN-LeetCode-2456",
+    "eligible": true,
+    "reasoning_efforts": [
+      "xhigh"
+    ],
+    "round": 2,
+    "source": "VALTEST"
+  },
+  {
+    "B": "error",
+    "C": "error",
+    "case": "MAIN-LeetCode-78",
+    "eligible": false,
+    "reasoning_efforts": [
+      "xhigh"
+    ],
+    "round": 2,
+    "source": "LeetCode-public-statement"
+  },
+  {
+    "B": "error",
+    "C": "executable",
+    "case": "MAIN-LeetCode-49",
+    "eligible": false,
+    "reasoning_efforts": [
+      "xhigh"
+    ],
+    "round": 3,
+    "source": "LeetCode-public-statement"
+  },
+  {
+    "B": "executable",
+    "C": "executable",
+    "case": "MAIN-LeetCode-2392",
+    "eligible": true,
+    "reasoning_efforts": [
+      "xhigh"
+    ],
+    "round": 3,
+    "source": "VALTEST"
+  },
+  {
+    "B": "executable",
+    "C": "executable",
+    "case": "MAIN-LeetCode-2456",
+    "eligible": true,
+    "reasoning_efforts": [
+      "xhigh"
+    ],
+    "round": 3,
+    "source": "VALTEST"
+  },
+  {
+    "B": "error",
+    "C": "error",
+    "case": "MAIN-LeetCode-349",
+    "eligible": false,
+    "reasoning_efforts": [
+      "xhigh"
+    ],
+    "round": 3,
+    "source": "LeetCode-public-statement"
+  },
+  {
+    "B": "error",
+    "C": "error",
+    "case": "MAIN-LeetCode-46",
+    "eligible": false,
+    "reasoning_efforts": [
+      "xhigh"
+    ],
+    "round": 3,
+    "source": "LeetCode-public-statement"
+  },
+  {
+    "B": "executable",
+    "C": "executable",
+    "case": "MAIN-LeetCode-310",
+    "eligible": true,
+    "reasoning_efforts": [
+      "xhigh"
+    ],
+    "round": 3,
+    "source": "VALTEST"
+  },
+  {
+    "B": "executable",
+    "C": "executable",
+    "case": "MAIN-LeetCode-2092",
+    "eligible": true,
+    "reasoning_efforts": [
+      "xhigh"
+    ],
+    "round": 3,
+    "source": "VALTEST"
+  },
+  {
+    "B": "error",
+    "C": "error",
+    "case": "MAIN-LeetCode-797",
+    "eligible": false,
+    "reasoning_efforts": [
+      "xhigh"
+    ],
+    "round": 3,
+    "source": "LeetCode-public-statement"
+  },
+  {
+    "B": "executable",
+    "C": "executable",
+    "case": "MAIN-LeetCode-368",
+    "eligible": true,
+    "reasoning_efforts": [
+      "xhigh"
+    ],
+    "round": 3,
+    "source": "LeetCode-public-statement"
+  },
+  {
+    "B": "error",
+    "C": "error",
+    "case": "MAIN-LeetCode-216",
+    "eligible": false,
+    "reasoning_efforts": [
+      "xhigh"
+    ],
+    "round": 3,
+    "source": "LeetCode-public-statement"
+  },
+  {
+    "B": "executable",
+    "C": "executable",
+    "case": "MAIN-LeetCode-187",
+    "eligible": true,
+    "reasoning_efforts": [
+      "xhigh"
+    ],
+    "round": 3,
+    "source": "LeetCode-public-statement"
+  },
+  {
+    "B": "executable",
+    "C": "executable",
+    "case": "MAIN-LeetCode-811",
+    "eligible": true,
+    "reasoning_efforts": [
+      "xhigh"
+    ],
+    "round": 3,
+    "source": "LeetCode-public-statement"
+  },
+  {
+    "B": "executable",
+    "C": "executable",
+    "case": "MAIN-AtCoder-abc396_e",
+    "eligible": true,
+    "reasoning_efforts": [
+      "xhigh"
+    ],
+    "round": 3,
+    "source": "ClarifyCodeBench"
+  },
+  {
+    "B": "executable",
+    "C": "executable",
+    "case": "MAIN-LeetCode-1489",
+    "eligible": true,
+    "reasoning_efforts": [
+      "xhigh"
+    ],
+    "round": 3,
+    "source": "VALTEST"
+  },
+  {
+    "B": "error",
+    "C": "error",
+    "case": "MAIN-LeetCode-491",
+    "eligible": false,
+    "reasoning_efforts": [
+      "xhigh"
+    ],
+    "round": 3,
+    "source": "LeetCode-public-statement"
+  },
+  {
+    "B": "executable",
+    "C": "executable",
+    "case": "MAIN-LeetCode-916",
+    "eligible": true,
+    "reasoning_efforts": [
+      "xhigh"
+    ],
+    "round": 3,
+    "source": "LeetCode-public-statement"
+  },
+  {
+    "B": "error",
+    "C": "error",
+    "case": "MAIN-LeetCode-241",
+    "eligible": false,
+    "reasoning_efforts": [
+      "xhigh"
+    ],
+    "round": 3,
+    "source": "LeetCode-public-statement"
+  },
+  {
+    "B": "executable",
+    "C": "executable",
+    "case": "MAIN-AtCoder-abc395_a",
+    "eligible": true,
+    "reasoning_efforts": [
+      "xhigh"
+    ],
+    "round": 3,
+    "source": "ClarifyCodeBench"
+  },
+  {
+    "B": "error",
+    "C": "error",
+    "case": "MAIN-LeetCode-39",
+    "eligible": false,
+    "reasoning_efforts": [
+      "xhigh"
+    ],
+    "round": 3,
+    "source": "LeetCode-public-statement"
+  },
+  {
+    "B": "error",
+    "C": "error",
+    "case": "MAIN-LeetCode-77",
+    "eligible": false,
+    "reasoning_efforts": [
+      "xhigh"
+    ],
+    "round": 3,
+    "source": "LeetCode-public-statement"
+  },
+  {
+    "B": "executable",
+    "C": "executable",
+    "case": "MAIN-LeetCode-927",
+    "eligible": true,
+    "reasoning_efforts": [
+      "xhigh"
+    ],
+    "round": 3,
+    "source": "VALTEST"
+  },
+  {
+    "B": "executable",
+    "C": "executable",
+    "case": "MAIN-LeetCode-599",
+    "eligible": true,
+    "reasoning_efforts": [
+      "xhigh"
+    ],
+    "round": 3,
+    "source": "LeetCode-public-statement"
+  },
+  {
+    "B": "executable",
+    "C": "executable",
+    "case": "MAIN-LeetCode-2115",
+    "eligible": true,
+    "reasoning_efforts": [
+      "xhigh"
+    ],
+    "round": 3,
+    "source": "VALTEST"
+  },
+  {
+    "B": "executable",
+    "C": "executable",
+    "case": "MAIN-LeetCode-784",
+    "eligible": true,
+    "reasoning_efforts": [
+      "xhigh"
+    ],
+    "round": 3,
+    "source": "LeetCode-public-statement"
+  },
+  {
+    "B": "executable",
+    "C": "error",
+    "case": "MAIN-AtCoder-arc191_c",
+    "eligible": false,
+    "reasoning_efforts": [
+      "xhigh"
+    ],
+    "round": 3,
+    "source": "ClarifyCodeBench"
+  },
+  {
+    "B": "executable",
+    "C": "executable",
+    "case": "MAIN-LeetCode-17",
+    "eligible": true,
+    "reasoning_efforts": [
+      "xhigh"
+    ],
+    "round": 3,
+    "source": "LeetCode-public-statement"
+  },
+  {
+    "B": "executable",
+    "C": "executable",
+    "case": "MAIN-LeetCode-301",
+    "eligible": true,
+    "reasoning_efforts": [
+      "xhigh"
+    ],
+    "round": 3,
+    "source": "LeetCode-public-statement"
+  },
+  {
+    "B": "error",
+    "C": "error",
+    "case": "MAIN-LeetCode-78",
+    "eligible": false,
+    "reasoning_efforts": [
+      "xhigh"
+    ],
+    "round": 3,
+    "source": "LeetCode-public-statement"
+  },
+  {
+    "B": "executable",
+    "C": "error",
+    "case": "MAIN-LeetCode-140",
+    "eligible": false,
+    "reasoning_efforts": [
+      "xhigh"
+    ],
+    "round": 3,
+    "source": "LeetCode-public-statement"
+  },
+  {
+    "B": "error",
+    "C": "error",
+    "case": "MAIN-LeetCode-721",
+    "eligible": false,
+    "reasoning_efforts": [
+      "xhigh"
+    ],
+    "round": 3,
+    "source": "LeetCode-public-statement"
+  }
+]

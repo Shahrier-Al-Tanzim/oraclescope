@@ -1,0 +1,5 @@
+scope,scheduled_blocks,eligible_bc_blocks,ineligible_bc_blocks,tasks,eligible_bc_tasks,scheduled_stages,returned_stages,stage_attempts
+Extra High,81,46,35,30,19,486,486,486
+Medium,8,3,5,8,3,48,48,48
+Mixed,1,0,1,1,0,6,6,6
+Pooled,90,49,41,30,19,540,540,540
